@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# FAISS index (generated, not source)
+indexes/
+.knowledge_base/processed_docs/
+
+# Audio outputs (generated)
+audio_outputs/
+
+# IDE
+.vscode/
