@@ -23,8 +23,8 @@ PIDGIN_MARKERS = [
     "abeg", "make", "wey", "dem", "na na",
     "sabi", "chop", "kpele", "e don", "e dey",
     "no be", "fit", "small small", "quick quick",
-    "sef", "abi", "sha", "nah", "comot",
-    "shey", "una", "im", "em", "dis", "dat"
+    "sef", "abi", "sha", "nah", "comot","e get",
+    "shey", "una", "im", "em", "dis", "dat", "de", "go", "go dey", "go don", "go fit"
 ]
 
 # Yoruba markers

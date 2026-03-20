@@ -13,7 +13,11 @@ pypdf
 pandas
 numpy
 python-dotenv
+soundfile
+noisereduce
+gtts
 langchain-groq
 langchain-google-genai
+langchain-cloudflare
 langchain-core
 langsmith

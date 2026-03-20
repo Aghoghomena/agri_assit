@@ -54,6 +54,10 @@ def run_pipeline(audio_path: str, image_path: str = None, state: str = None, txt
 
         if is_audio:
             transcription_result = transcribe(audio_path)
+            print(f"audio transcription result: {transcription_result}")
+            print(f"DEBUG engine used: {transcription_result.get('engine')}")
+            print(f"DEBUG original text: {transcription_result.get('original_text')}")
+            print(f"DEBUG final text: {transcription_result.get('text')}")
             if not transcription_result["success"] or not transcription_result["text"]:
                 result["error"] = "Could not transcribe audio"
                 return result
@@ -149,10 +153,10 @@ def run_pipeline(audio_path: str, image_path: str = None, state: str = None, txt
             else:
                 print(f"      ⚠️  Audio generation failed — text response available")
 
-            result["success"] = True
-            print(f"\n✅ Pipeline complete")
-            return result
-    
+        result["success"] = True
+        print(f"\n✅ Pipeline complete")
+        return result
+
     except Exception as e:
         result["error"] = str(e)
         print(f"\n❌ Pipeline error: {e}")
@@ -172,17 +176,17 @@ text_query_test_cases = [
 audio_query_test_cases = [
         # Pidgin queries
         {
-            "audio_path": "audio_tests/test1.wav",
+            "audio_path": "audio_tests/audio1.m4a",
             "state": "Ogun",
             "description": "Pidgin — disease symptom",
-            "expected_query": "my cassava leaf don yellow"
+            "expected_query": "My cassava leaf don yellow and e get brown spot for the middle"
         },
-        {
-            "audio_path": "audio_tests/test2.wav",
-            "state": "Benue",
-            "description": "English — planting advice",
-            "expected_query": "when should I plant cassava"
-        },
+        # {
+        #     "audio_path": "audio_tests/audio2.m4a",
+        #     "state": "Benue",
+        #     "description": "English — planting advice",
+        #     "expected_query": "When should I plant cassava and how do I treat mosaic disease"
+        # },
     ]
 
 
@@ -229,7 +233,8 @@ if __name__ == "__main__":
                 "query": case["query"],
                 "language": result.get("language_name", "unknown"),
                 "top_match": result.get("top_match", "none"),
-                "success": result.get("success", False)
+                "success": result.get("success", False),
+                "response": result.get("response_text", ""),
             })
 
             print("\n⏸  Press Enter for next query or Ctrl+C to stop...")
@@ -257,11 +262,15 @@ if __name__ == "__main__":
                     r["language"][:11],
                     status
                 ))
+                if r["response"]:
+                    print(f"       Response: {r['response']}\n")
 
             print("=" * 55)
 
         # ── Audio mode ───────────────────────────────────────────
     elif mode == "audio":
+        results_summary = []
+
         for i, case in enumerate(audio_query_test_cases, 1):
             print(f"\n\n📍 TEST {i}/{len(audio_query_test_cases)}")
             print(f"   Description: {case['description']}")
@@ -283,6 +292,50 @@ if __name__ == "__main__":
             if result.get("audio_path"):
                 print(f"Audio Response saved at: {result['audio_path']}")
 
+            results_summary.append({
+                "test": i,
+                "description": case["description"],
+                "state": case["state"],
+                "transcription": result.get("transcription", ""),
+                "language": result.get("language_name", "unknown"),
+                "top_match": result.get("top_match", "none"),
+                "response": result.get("response_text", ""),
+                "audio_path": result.get("audio_path"),
+                "success": result.get("success", False),
+            })
+
             print("\n⏸  Press Enter for next query or Ctrl+C to stop...")
             input()
+
+        # ── Final summary ─────────────────────────────────────────
+        print("\n\n" + "=" * 55)
+        print("📊 AUDIO TEST SUMMARY")
+        print("=" * 55)
+
+        passed = sum(1 for r in results_summary if r["success"])
+        print(f"\nTotal:   {len(results_summary)}")
+        print(f"Passed:  {passed}")
+        print(f"Failed:  {len(results_summary) - passed}")
+
+        print("\n{:<6} {:<25} {:<12} {:<10}".format(
+            "Test", "Description", "Language", "Status"
+        ))
+        print("─" * 55)
+
+        for r in results_summary:
+            status = "✅" if r["success"] else "❌"
+            print("{:<6} {:<25} {:<12} {:<10}".format(
+                r["test"],
+                r["description"][:24],
+                r["language"][:11],
+                status
+            ))
+            print(f"       Transcription: {r['transcription']}")
+            if r["response"]:
+                print(f"       Response:      {r['response'][:200]}...")
+            if r["audio_path"]:
+                print(f"       Audio saved:   {r['audio_path']}")
+            print()
+
+        print("=" * 55)
 

@@ -1,17 +1,23 @@
-ELEVENLABS_API_KEY=
-GEMINI_API_KEY=
-GEMINI_API_KEY2=
-GEMINI_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai/
-GEMINI_API_MODEL=gemini-2.5-flash-lite
-
-LANGSMITH_TRACING=true
-LANGCHAIN_TRACING_V2=true
-LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com
-LANGSMITH_API_KEY=
-LANGSMITH_PROJECT=tutorials
-
-
+# ── LLM providers ─────────────────────────────────────────────
 GROQ_API_KEY=
 GROQ_URL=https://api.groq.com/openai/v1
 
+GEMINI_API_KEY=
+GEMINI_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai/
+GEMINI_API_MODEL=gemini-2.5-flash-lite
+
+# ── Text-to-Speech ─────────────────────────────────────────────
+# Optional — if not set, gTTS (free) is used as fallback
+ELEVENLABS_API_KEY=
+
+# ── Location ───────────────────────────────────────────────────
 IPINFO_TOKEN=
+
+# ── LangSmith tracing ─────────────────────────────────────────
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=
+LANGCHAIN_PROJECT=agriassist
+LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
+
+# ── Performance ────────────────────────────────────────────────
+TOKENIZERS_PARALLELISM=false

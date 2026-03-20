@@ -1,8 +1,12 @@
 import os
-from langchain_groq import ChatGroq
-from dotenv import load_dotenv
-from config import llm
+
+from langsmith import traceable
+from lms import get_model
 from language import get_response_language_instruction
+from langchain_core.messages import HumanMessage, SystemMessage
+
+
+llm = get_model("qwen-32b")
 
 
 def generate_response(farmer_query: str,retrieved_chunks: list,zone_context: str,climate_context: str,language_code: str = "en") -> dict:
@@ -79,24 +83,18 @@ def generate_response(farmer_query: str,retrieved_chunks: list,zone_context: str
 
     # ── Call LLM ───────────────────────────────────────────
     try:
-        message = llm.messages.create(
-            max_tokens=400,
-            messages=[
-                {
-                    "role": "user",
-                    "content": user_message
-                }
-            ],
-            system=system_prompt
-        )
+        messages = [
+            SystemMessage(content=system_prompt),
+            HumanMessage(content=user_message)
+        ]
+        message = llm.invoke(messages)
 
-        response_text = message.content[0].text.strip()
+        response_text = message.content.strip()
 
         return {
             "response": response_text,
             "language": language_code,
-            "tokens_used": message.usage.input_tokens +
-                           message.usage.output_tokens,
+            "tokens_used": message.response_metadata.get("token_usage", {}).get("total_tokens", 0),
             "success": True,
             "error": None
         }

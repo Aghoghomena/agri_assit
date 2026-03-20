@@ -8,7 +8,11 @@ __pycache__/
 
 # FAISS index (generated, not source)
 indexes/
-.knowledge_base/processed_docs/
+knowledge_base/processed_docs/
+
+# Generated audio
+processed_audio/
+audio_tests/
 
 # Audio outputs (generated)
 audio_outputs/
