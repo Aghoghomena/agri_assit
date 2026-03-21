@@ -1,23 +1,39 @@
-gradio
-openai-whisper
-sentence-transformers
-faiss-cpu
-transformers
-torch
-torchvision
-Pillow
-langdetect
-requests
-elevenlabs
-pypdf
-pandas
-numpy
-python-dotenv
-soundfile
-noisereduce
-gtts
+# ── LLM / LangChain ───────────────────────────────────────────
 langchain-groq
 langchain-google-genai
 langchain-cloudflare
+langchain-openai
+langchain-deepseek
 langchain-core
 langsmith
+groq
+
+# ── Speech ────────────────────────────────────────────────────
+openai-whisper
+torchaudio
+soundfile
+noisereduce
+gtts
+elevenlabs
+transformers
+
+# ── Embeddings & Vector Search ────────────────────────────────
+sentence-transformers
+faiss-cpu
+
+# ── ML / Compute ──────────────────────────────────────────────
+torch
+torchvision
+numpy
+
+# ── Document loading ──────────────────────────────────────────
+pypdf
+beautifulsoup4
+requests
+pandas
+
+# ── Utils ─────────────────────────────────────────────────────
+python-dotenv
+langdetect
+Pillow
+gradio

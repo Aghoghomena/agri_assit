@@ -12,7 +12,7 @@ AgriAssist is a voice and text-based AI advisory system that helps Nigerian smal
 4. **Location Context** — Pulls agro-ecological zone data for the farmer's Nigerian state
 5. **Climate Context** — Fetches live 14-day rainfall and temperature data
 6. **Knowledge Retrieval** — Searches a FAISS vector index of cassava disease knowledge
-7. **RAG Response** — Generates a grounded advisory response via an LLM (Groq/Cloudflare)
+7. **RAG Response** — Generates a grounded advisory response via an LLM (Groq, Gemini, Cloudflare, DeepSeek, or OpenAI — configurable via `lms.py`)
 8. **Text-to-Speech** — Converts response to audio using ElevenLabs (falls back to gTTS if unavailable)
 
 ---
@@ -25,14 +25,17 @@ agriassist/
 ├── rag.py              # RAG response generation (LLM)
 ├── retriever.py        # FAISS vector search
 ├── embedder.py         # Build the FAISS index from chunks
+├── load_dataset.py     # Load and chunk source documents
 ├── stt.py              # Speech-to-text (Whisper)
+├── stt2.py             # Alternative STT using Wav2Vec2
 ├── tts.py              # Text-to-speech (ElevenLabs + gTTS fallback)
 ├── audio_processor.py  # Audio enhancement (noise removal, EQ)
 ├── language.py         # Language detection
 ├── climate.py          # Real-time climate data
 ├── nigeria_context.py  # Nigerian state/zone data
-├── config.py           # LLM and API client setup
-├── lms.py              # LLM model selector
+├── lms.py              # LLM model selector (Groq, Gemini, Cloudflare, DeepSeek)
+├── evaluate.py         # Pipeline evaluation runner
+├── evaluator.py        # Evaluation metrics
 ├── knowledge_base/     # Source documents and processed chunks
 ├── indexes/            # Generated FAISS index (created by embedder.py)
 ├── audio_outputs/      # Generated audio responses

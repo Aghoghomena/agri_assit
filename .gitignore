@@ -17,5 +17,8 @@ audio_tests/
 # Audio outputs (generated)
 audio_outputs/
 
+# Generated evaluation results
+evaluation_results_*.json
+
 # IDE
 .vscode/
