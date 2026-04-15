@@ -1,76 +1,129 @@
 # AgriAssist — AI Crop Advisory for Nigerian Farmers
 
-AgriAssist is a voice and text-based AI advisory system that helps Nigerian smallholder cassava farmers diagnose crop diseases and get farming advice. It supports English, Nigerian Pidgin, Yoruba, and Hausa, and uses real-time climate data to give location-specific recommendations.
+AgriAssist is a voice and text-based AI system that gives Nigerian smallholder cassava farmers instant, localised crop disease advice — in their own language, spoken back to them as audio. A farmer can send a voice note asking why their cassava leaves are turning yellow and receive a spoken response grounded in real agricultural knowledge, tailored to their state's climate and agro-ecological zone.
+
+### Why it matters
+
+Nigeria is the world's largest cassava producer, yet most smallholder farmers have no affordable access to agronomists. Crop disease can wipe out an entire harvest before help arrives. AgriAssist bridges that gap — it works with voice (no typing required) and messages, supports Nigerian Pidgin and local languages, and gives grounded advice backed by a knowledge base rather than hallucinated recommendations.
 
 ---
 
-## How It Works
+## Demo
 
-1. **Input** — Farmer asks a question by voice or text
-2. **Transcribe** — Voice input is enhanced (noise removal, EQ) then transcribed using Whisper
-3. **Language Detection** — Detects English, Pidgin, Yoruba, or Hausa automatically
-4. **Location Context** — Pulls agro-ecological zone data for the farmer's Nigerian state
-5. **Climate Context** — Fetches live 14-day rainfall and temperature data
-6. **Knowledge Retrieval** — Searches a FAISS vector index of cassava disease knowledge
-7. **RAG Response** — Generates a grounded advisory response via an LLM (Groq, Gemini, Cloudflare, DeepSeek, or OpenAI — configurable via `lms.py`)
-8. **Text-to-Speech** — Converts response to audio using ElevenLabs (falls back to gTTS if unavailable)
+> Coming soon — link will be added here when deployed.
+
+To run locally, see [How to Run](#how-to-run) below.
+
+### Versions
+
+**v1 (current)** — Terminal-based. Run queries via text or audio file through the command line. Designed for testing and evaluation of the core pipeline.
+
+**v2 (planned)** — WhatsApp integration. Farmers will be able to send voice notes directly via WhatsApp and receive spoken advisory responses — no app download required.
 
 ---
 
-## Project Structure
+## Architecture
 
 ```
-agriassist/
-├── app.py              # Main entry point — run this
-├── rag.py              # RAG response generation (LLM)
-├── retriever.py        # FAISS vector search
-├── embedder.py         # Build the FAISS index from chunks
-├── load_dataset.py     # Load and chunk source documents
-├── stt.py              # Speech-to-text (Whisper)
-├── stt2.py             # Alternative STT using Wav2Vec2
-├── tts.py              # Text-to-speech (ElevenLabs + gTTS fallback)
-├── audio_processor.py  # Audio enhancement (noise removal, EQ)
-├── language.py         # Language detection
-├── climate.py          # Real-time climate data
-├── nigeria_context.py  # Nigerian state/zone data
-├── lms.py              # LLM model selector (Groq, Gemini, Cloudflare, DeepSeek)
-├── evaluate.py         # Pipeline evaluation runner
-├── evaluator.py        # Evaluation metrics
-├── knowledge_base/     # Source documents and processed chunks
-├── indexes/            # Generated FAISS index (created by embedder.py)
-├── audio_outputs/      # Generated audio responses
-├── processed_audio/    # Enhanced audio files (created by audio_processor.py)
-├── audio_tests/        # Test audio input files
-├── requirements.txt
-└── .env
+┌─────────────────────────────────────────────────────────┐
+│                    FARMER INPUT                         │
+│              Voice Recording or Text Query              │
+└────────────────────────┬────────────────────────────────┘
+                         │
+                         ▼
+┌─────────────────────────────────────────────────────────┐
+│               AUDIO PROCESSOR  (audio_processor.py)     │
+│   Noise removal · EQ boost · Format conversion (ffmpeg) │
+└────────────────────────┬────────────────────────────────┘
+                         │ cleaned WAV
+                         ▼
+┌─────────────────────────────────────────────────────────┐
+│                  STT  (stt.py)                          │
+│             Whisper — multilingual transcription        │
+└──────────────┬──────────────────────────────────────────┘
+               │ transcribed text
+               ▼
+┌──────────────────────────────┐   ┌───────────────────────────────┐
+│   LANGUAGE DETECTION         │   │   LOCATION + CLIMATE CONTEXT  │
+│   (language.py)              │   │   (nigeria_context.py)        │
+│   English / Pidgin /         │   │   (climate.py)                │
+│   Yoruba / Hausa             │   │   Zone · Rainfall · Season    │
+└──────────────┬───────────────┘   └───────────────┬───────────────┘
+               │                                   │
+               └──────────────┬────────────────────┘
+                              │
+                              ▼
+┌─────────────────────────────────────────────────────────┐
+│              RETRIEVER  (retriever.py)                  │
+│   FAISS vector index · Sentence-BERT embeddings         │
+│   Top-k semantic search over cassava knowledge base     │
+└────────────────────────┬────────────────────────────────┘
+                         │ top-k chunks
+                         ▼
+┌─────────────────────────────────────────────────────────┐
+│                RAG  (rag.py)                            │
+│   LLM prompt = query + chunks + zone + climate          │
+│   Groq / Gemini / Cloudflare / DeepSeek (via lms.py)   │
+│   Grounded response — no hallucinated treatments        │
+└────────────────────────┬────────────────────────────────┘
+                         │ advisory text
+                         ▼
+┌─────────────────────────────────────────────────────────┐
+│                TTS  (tts.py)                            │
+│   ElevenLabs (primary) → gTTS fallback                  │
+└────────────────────────┬────────────────────────────────┘
+                         │
+                         ▼
+                  🔊 Audio Response
 ```
 
 ---
 
-## Setup
+## Tech Stack
 
-### 1. Clone and create a virtual environment
+| Layer | Technology |
+|---|---|
+| LLM | Groq (Llama 3.1), Gemini, Cloudflare Workers AI, DeepSeek |
+| Embeddings | Sentence-BERT (`all-MiniLM-L6-v2`) via `sentence-transformers` |
+| Vector Store | FAISS (Facebook AI Similarity Search) |
+| Orchestration | LangChain Core (`langchain-groq`, `langchain-google-genai`) |
+| Observability | LangSmith |
+| STT | OpenAI Whisper |
+| TTS | ElevenLabs (primary), gTTS (fallback) |
+| Audio Processing | noisereduce, soundfile, ffmpeg |
+| Climate Data | Open-Meteo API |
+| Language | Python 3.13 |
+
+---
+
+## What I Learned / Challenges
+
+**Multi-language detection without a model** — `langdetect` cannot identify Nigerian Pidgin English, so I built a marker-word detection layer that runs before the fallback. Getting the threshold right (≥2 Pidgin markers) without false-positives from English sentences that happen to contain "don" or "na" took iteration.
+
+**Grounding the LLM** — Early versions of the system would hallucinate treatments not in the knowledge base. The fix was tightening the system prompt rules and only passing retrieved chunks as context, forcing the model to cite what it knows or admit uncertainty.
+
+**Audio quality from real field recordings** — Test audio from a phone recorded near a market was nearly unusable. Adding a noise reduction + EQ pipeline (`audio_processor.py`) using `noisereduce` with a 0.5s noise sample significantly improved Whisper accuracy.
+
+**FAISS path bugs** — `os.makedirs("indexes")` only creates the top-level directory; `os.path.join("indexes", "indexes/text_index.faiss")` doubles the path. This caused silent write failures. Fixed by building paths consistently from a single `index_dir` root.
+
+**LangChain vs Anthropic SDK differences** — The RAG module was originally written using the Anthropic SDK call style (`llm.messages.create`, `message.content[0].text`, `message.usage.input_tokens`). Switching to a LangChain `ChatGroq` object required rewriting the call to `llm.invoke()` and reading `message.content` and `message.response_metadata` instead.
+
+---
+
+## How to Run
+
+### 1. Clone and set up environment
 
 ```bash
 git clone <your-repo-url>
 cd agriassist
 python3 -m venv venv
 source venv/bin/activate
-```
-
-### 2. Install dependencies
-
-```bash
 pip install -r requirements.txt
+brew install ffmpeg   # macOS — required for audio processing
 ```
 
-You also need `ffmpeg` installed on your system (used for audio conversion):
-```bash
-brew install ffmpeg        # macOS
-sudo apt install ffmpeg    # Ubuntu/Debian
-```
-
-### 3. Create your `.env` file
+### 2. Create your `.env` file
 
 ```
 GROQ_API_KEY=your_groq_api_key
@@ -85,77 +138,62 @@ LANGCHAIN_PROJECT=agriassist
 LANGCHAIN_ENDPOINT=https://api.smith.langchain.com
 ```
 
-> `ELEVENLABS_API_KEY` is optional. If not set, the system automatically falls back to gTTS (free, no credits needed).
+### 3. Build the knowledge base index
 
-### 4. Build the knowledge base index
-
-Run once, or whenever you update your knowledge base documents:
+Run once, or whenever you update your source documents:
 
 ```bash
-python load_sources.py   # processes documents into chunks
-python embedder.py       # builds the FAISS vector index
+python load_sources.py   # chunks documents
+python embedder.py       # builds FAISS index
 ```
 
----
-
-## Running the App
+### 4. Run
 
 ```bash
 python app.py
 ```
 
-You will be prompted to select a mode:
-
-```
-Select mode:
-  1. text  — runs predefined text queries (no microphone needed)
-  2. audio — runs audio file queries through the full pipeline
-```
-
-### Text mode
-
-Runs through predefined queries in `app.py`. Edit `text_query_test_cases` to add your own.
-
-### Audio mode
-
-Runs audio files through the full pipeline — transcription, language detection, RAG, and speech output. Add files to `audio_tests/` and update `audio_query_test_cases` in `app.py`.
+Select `text` to run predefined queries, or `audio` to run audio files through the full pipeline.
 
 ---
 
-## TTS Behaviour
+## Supported Languages
 
-| Condition                        | Engine Used  |
-|----------------------------------|--------------|
-| `ELEVENLABS_API_KEY` set + valid | ElevenLabs   |
-| ElevenLabs fails or key missing  | gTTS (free)  |
-
-Audio responses are saved to `audio_outputs/`.
-
----
+| Language | Code |
+|---|---|
+| English | `en` |
+| Nigerian Pidgin | `pidgin` |
+| Yoruba | `yo` |
+| Hausa | `ha` |
 
 ## Supported States
 
 Lagos, Ogun, Benue, Kogi, Kano, Kaduna, Abuja, Rivers, Enugu, Imo
 (Falls back to Guinea Savanna defaults for unlisted states)
 
-## Supported Languages
-
-| Language         | Code     |
-|------------------|----------|
-| English          | `en`     |
-| Nigerian Pidgin  | `pidgin` |
-| Yoruba           | `yo`     |
-| Hausa            | `ha`     |
-
 ---
 
-## Testing Individual Components
+## Project Structure
 
-```bash
-python nigeria_context.py    # test zone/location data
-python climate.py            # test climate data fetching
-python language.py           # test language detection
-python retriever.py          # test knowledge base search
-python audio_processor.py audio_tests/audio1.m4a   # test audio enhancement
-python tts.py                # test text-to-speech
 ```
+agriassist/
+├── app.py              # Entry point and test runner
+├── rag.py              # RAG response generation
+├── retriever.py        # FAISS semantic search
+├── embedder.py         # Build knowledge base index
+├── load_dataset.py     # Chunk source documents
+├── stt.py              # Whisper speech-to-text
+├── tts.py              # ElevenLabs + gTTS text-to-speech
+├── audio_processor.py  # Noise removal and audio enhancement
+├── language.py         # Language detection
+├── climate.py          # Real-time climate data
+├── nigeria_context.py  # Nigerian state and zone data
+├── lms.py              # LLM selector (Groq, Gemini, Cloudflare, DeepSeek)
+├── evaluate.py         # Evaluation runner
+├── evaluator.py        # Evaluation metrics
+├── knowledge_base/     # Source documents and chunks
+├── indexes/            # Generated FAISS index
+├── audio_outputs/      # Generated audio responses
+└── requirements.txt
+```
+Built by Aghogho Joy Olokpa — connect with me on LinkedIn https://www.linkedin.com/in/aghogho-olokpa-1b0b11115.
