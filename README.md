@@ -1,4 +1,7 @@
-# AgriAssist — AI Crop Advisory for Nigerian Farmers
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![LangChain](https://img.shields.io/badge/LangChain-enabled-blueviolet)
+![LangSmith](https://img.shields.io/badge/LangSmith-traced-orange)
+# AgriAssist — AI Crop Advisory for Nigerian Farmers 🟢 v1 · Terminal · Working    🟡 v2 · WhatsApp · In Development
 
 AgriAssist is a voice and text-based AI system that gives Nigerian smallholder cassava farmers instant, localised crop disease advice — in their own language, spoken back to them as audio. A farmer can send a voice note asking why their cassava leaves are turning yellow and receive a spoken response grounded in real agricultural knowledge, tailored to their state's climate and agro-ecological zone.
 
