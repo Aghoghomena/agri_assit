@@ -1,0 +1,2407 @@
+{
+  "metadata": {
+    "created_at": "2026-05-19T18:21:28.910617",
+    "scope": "Cassava — Nigeria / West Africa / Sub-Saharan Africa",
+    "sources": [
+      "PubMed Central",
+      "Semantic Scholar",
+      "CORE.ac.uk",
+      "AGRIS (FAO)"
+    ],
+    "total_papers": 118,
+    "queries_used": [
+      "cassava mosaic disease Nigeria",
+      "cassava brown streak disease West Africa",
+      "cassava bacterial blight Nigeria",
+      "cassava whitefly Nigeria",
+      "cassava mealybug Sub-Saharan Africa",
+      "cassava farming Nigeria",
+      "cassava variety Nigeria West Africa",
+      "cassava post harvest Nigeria",
+      "cassava soil fertility West Africa",
+      "cassava anthracnose Nigeria",
+      "cassava root rot Nigeria",
+      "cassava CMD Nigeria resistance",
+      "cassava IITA Nigeria improvement",
+      "cassava yield Nigeria"
+    ]
+  },
+  "papers": [
+    {
+      "id": "3aae2f033a54",
+      "source": "PubMed Central",
+      "title": "Molecular evidence of recent hybridization between eastern and western populations of a whitefly species on cassava in the Democratic Republic of the Congo: A potential threat to the spread of cassava brown streak disease.",
+      "authors": [
+        "Likiti Kola O",
+        "Simiand C",
+        "Ally HM",
+        "van Brunschot SL",
+        "Pita JS",
+        "Colvin J",
+        "Te Kazangba GM",
+        "Delatte H"
+      ],
+      "year": "2026",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13037998/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13037998/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947489"
+    },
+    {
+      "id": "011d1c05cc55",
+      "source": "PubMed Central",
+      "title": "The Alarming Eastward Front of Cassava Mosaic Disease Reported in Guinea and Sierra Leone Reaches Western Côte d'Ivoire.",
+      "authors": [
+        "Pita JS",
+        "Tiendrébéogo F",
+        "Eni AO",
+        "Amoakon WJ",
+        "Kouakou BSM",
+        "Combala M",
+        "Yoboue AAN",
+        "Eboulem GR",
+        "Otron DH",
+        "Koné MM",
+        "Seka JSS",
+        "Aka RAK",
+        "Savi MK",
+        "Ndougonna C",
+        "Kouassi NK"
+      ],
+      "year": "2026",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13030715/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13030715/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947545"
+    },
+    {
+      "id": "e4e27ea3ad45",
+      "source": "PubMed Central",
+      "title": "Genome-wide association study of post-harvest physiological deterioration in cassava (Manihot esculenta Crantz) using visual and AI-powered phenotyping.",
+      "authors": [
+        "Dankwa KO",
+        "Melendez JLL",
+        "Giraldo JC",
+        "Sánchez-Sarria CE",
+        "Selvaraj M",
+        "Olasanmi B",
+        "Gimode W"
+      ],
+      "year": "2026",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13144131/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13144131/",
+      "doi": "",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:46.403578"
+    },
+    {
+      "id": "08e456cd7839",
+      "source": "PubMed Central",
+      "title": "Advances and prospects of genomic-assisted breeding in roots, tubers, and banana crops.",
+      "authors": [
+        "Agre PA",
+        "Uwimana B",
+        "Nkouaya Mbanjo EG",
+        "Ferguson M",
+        "Bhattacharjee R",
+        "Nyine M",
+        "Banda V",
+        "Peteti P",
+        "Mouritala S",
+        "Ismail KS",
+        "Amah D",
+        "Kolombia Y",
+        "Batte M",
+        "Tripathi JN",
+        "Nakato V",
+        "Shah T",
+        "Swennen R",
+        "Asfaw A",
+        "Ismail RY",
+        "Tripathi L",
+        "Mushoriwa H"
+      ],
+      "year": "2026",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13024393/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13024393/",
+      "doi": "",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:00.457631"
+    },
+    {
+      "id": "a56248523d6d",
+      "source": "PubMed Central",
+      "title": "Enhancing Year-Round Cassava Production and Processing in Colombia Through Varieties with Stable Root Dry Matter Content.",
+      "authors": [
+        "Rosero A",
+        "Lenis JI",
+        "León R",
+        "Araujo H",
+        "García J",
+        "Orozco A",
+        "Martínez R",
+        "Montes M",
+        "De la Ossa V",
+        "Cordero C",
+        "Salazar S",
+        "Morante N",
+        "Delgado LF",
+        "Ceballos H"
+      ],
+      "year": "2026",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12899750/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12899750/",
+      "doi": "",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:06.201125"
+    },
+    {
+      "id": "d93359912785",
+      "source": "PubMed Central",
+      "title": "Advancements and strategies of genetic improvement in cassava (Manihot esculenta Crantz): from conventional to genomic approaches.",
+      "authors": [
+        "Xiao L",
+        "Cheng D",
+        "Ou W",
+        "Chen X",
+        "Rabbi IY",
+        "Wang W",
+        "Li K",
+        "Yan H"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11886850/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11886850/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848230"
+    },
+    {
+      "id": "83caab4de4bd",
+      "source": "PubMed Central",
+      "title": "Progress and Impacts of \"Omics\" Technologies in Understanding the Drought Response in Cassava: Adoption for Food Security in Africa.",
+      "authors": [
+        "Mantewu A",
+        "Figlan S",
+        "Assefa A",
+        "Rauwane M"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12703415/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12703415/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848280"
+    },
+    {
+      "id": "0d5c6c5b4de2",
+      "source": "PubMed Central",
+      "title": "A BAC-guided haplotype assembly pipeline increases the resolution of the virus resistance locus CMD2 in cassava.",
+      "authors": [
+        "Cornet L",
+        "Zaidi SS",
+        "Li J",
+        "Ngapout Y",
+        "Shakir S",
+        "Meunier L",
+        "Callot C",
+        "Marande W",
+        "Hanikenne M",
+        "Rombauts S",
+        "Van de Peer Y",
+        "Vanderschuren H"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12206362/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12206362/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848301"
+    },
+    {
+      "id": "7ae8bc5ba4f6",
+      "source": "PubMed Central",
+      "title": "Improving the diagnosis of cassava mosaic begomoviruses using Oxford Nanopore Technology sequencing.",
+      "authors": [
+        "Combala M",
+        "Tibiri EB",
+        "Pita JS",
+        "Eni AO",
+        "Sawadogo S",
+        "Name PE",
+        "Zongo S",
+        "Kouhoumouri P",
+        "Sagnon A",
+        "Efekemo OP",
+        "Onile-Ere O",
+        "Oppong A",
+        "Ndougonna C",
+        "Tiendrébéogo F"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12638911/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12638911/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848320"
+    },
+    {
+      "id": "5602ddf302ba",
+      "source": "PubMed Central",
+      "title": "Emergence of begomoviruses and DNA satellites associated with weeds and intercrops: a potential threat to sustainable production of cassava in Côte d'Ivoire.",
+      "authors": [
+        "Yoboué AAN",
+        "Kouakou BSM",
+        "Pita JS",
+        "N'Zué B",
+        "Amoakon WJ",
+        "Kouassi KM",
+        "Vanié-Léabo LPL",
+        "Kouassi NK",
+        "Sorho F",
+        "Zouzou M"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11896984/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11896984/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848343"
+    },
+    {
+      "id": "be6c41c201f6",
+      "source": "CORE.ac.uk",
+      "title": "Field Evaluation of Local and Improved Cassava Varieties for Cassava Mosaic Begomoviruses in Lower Eastern Kenya Region",
+      "authors": [
+        "Hunja, Carol Wangui",
+        "Kimatu, Josphert Ngui",
+        "Kituyi, Sarah Naulikha",
+        "Nyaboga, Evans Nyaega",
+        "Onyango, Ephine Awuor"
+      ],
+      "year": "2025",
+      "abstract": "Cassava is a drought-tolerant crop that can help ensure long-term food security in Kenya. However, various diseases and climatic variations pose significant challenges to its production. One of the most detrimental diseases affecting cassava is cassava mosaic disease (CMD), primarily caused in East Africa by two viral species: East Africa Cassava Mosaic Virus (EACMV) and African Cassava Mosaic Virus (ACMV). This study focused on agronomically screening different cassava varieties for diseases and examining their prevalence across Makueni, Machakos, and Kitui Counties in Kenya, using an experimental design. The aim was to determine the cause of abnormal morphological changes observed in some cassava varieties in the field. The investigation revealed that all cassava varieties grown in Kitui, Makueni, and Machakos counties were affected by CMD, except for the bitter cassava variety grown in Kitui County. Morphological confirmation of CMD was conducted by carefully examining the disease characteristics in the field, supported by literature on cassava leaf diseases. Statistical analysis showed no significant difference in the prevalence of ACMV and EACMV among the locations (p = 0.3141 &gt; 0.05) and (p = 0.1394 &gt; 0.05) or between the cultivars (p = 0.3141 &gt; 0.05) and (p = 0.1394 &gt; 0.05), respectively. Additionally, molecular analysis performed on randomly selected leaves confirmed the presence of ACMV and EACMV in the three counties. For improved management of cassava, further research should focus on bitter cassava to better understand the genetic traits that make it less susceptible to CMD and to inform future breeding programs",
+      "pdf_url": "https://core.ac.uk/download/666875247.pdf",
+      "page_url": "https://core.ac.uk/works/297966345",
+      "doi": "10.18006/2025.13(3).347.354",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.163265"
+    },
+    {
+      "id": "ac357ac092a3",
+      "source": "CORE.ac.uk",
+      "title": "A Decade (2002 â€“ 2012) of Presidential Intervention on Cassava in Nigeria; the Successes and Challenges",
+      "authors": [
+        "Ohimain, Elijah I."
+      ],
+      "year": "2025",
+      "abstract": "Agriculture used to be the mainstay of Nigeria before crude oil was discovered in commercial quantities in 1956. However, Nigeria neglected agriculture in preference to oil due to the oil boom in the early 1970s, resulting in the country to become a major importer of food, particularly of wheat and rice to the detriment of the countryâ€™s economy. Hence, the government of Nigeria, which wished to reduce the food importation bill of the country, pursued a presidential intervention on cassava (PIC) programme. The government created policies that supported the industrialization of cassava, such as 10% cassava bread policy, 10% bioethanol in gasoline and replacement of paraffin with ethanol gel fuel as the cooking fuel. The paper presented both the success and challenges of the PIC in Nigeria. The PIC brought massive investment and employment in the cassava subsector, reduction in the food import bills of Nigeria and increase in cassava yield from 10.8 t/ha to 20 t/ha. As a result, Nigeria became the largest producer of cassava in the world. However, the PIC led to some problems, such as the expansion of cassava farm into virgin forest, cassava gluts in some areas of the country whereas scarcity in other areas and increased amounts of cassava processing wastes which were among the challenges of the policy",
+      "pdf_url": "https://core.ac.uk/download/655613174.pdf",
+      "page_url": "https://core.ac.uk/works/279653410",
+      "doi": "10.9734/ajaees/2015/16979",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.163519"
+    },
+    {
+      "id": "b357549c1a8b",
+      "source": "CORE.ac.uk",
+      "title": "Accessing the role of Umudike seeds in the cassava seed value chain in Nigeria",
+      "authors": [
+        "Nzenwa, Thankgod"
+      ],
+      "year": "2025",
+      "abstract": "Over the years, farmers have consistently faced challenges in accessing improved, high-quality planting materials for cassava production. Farmers have relied mostly on saved seeds from previous production or from their fellow farmers to access planting materials. Occasionally, every 5-10 years, state and non-state actors, through their interventions, have distributed planting materials to farmers, but this practice has proven not to be sustainable in addressing the issues of availability, accessibility, and affordability of pure, clean, true-to-type cassava seeds. Distortion of the breeding pipeline, poor investment in the seed system, non-integration of cassava seed actors and commercialization of the value chain, non-existent market segmentation, and a weak regulatory system have contributed to farmers' inability to access high-quality cassava seeds. Price fluctuations, supply-chain inefficiencies, farmers and herdsmen clashes leading to crop destruction, and rising costs of fuel have also hindered access to improved cassava seeds. These factors have resulted in poor adoption of good agronomic practices (GAP), low productivity per unit hectare, a weak value chain finance mechanism, and low scaling capabilities of the farmers. There is a high dependence on the importation of cassava derivatives, leading to low income for the farmers. Farmers have found it difficult to meet local demands as the supply-demand gap widens. Low processing industries and soaring production costs have all resulted in negative livelihood outcomes for the farmers. Cassava, as a staple food and nutrition crop, plays an important role in the livelihoods of farmers. It has become significant because of its numerous derivatives, making it an industrial crop. The importance of cassava lies in its value chain, ability to create wealth, improve farmers' livelihoods, and its job creation potential. Umudike Seeds is a spin-off company established by the National Root Crops Research Institute (NRCRI) as an Early Generation Seed Company (EGS) to address the gaps in the cassava seed sub-sector in Nigeria by producing and commercializing EGS of cassava. These challenges have set Umudike Seeds on a course to contribute to creating a formal cassava seed system with its partners in the BASICS II project. Boosting cassava production and productivity will entail farmers having access to clean and disease-free cassava planting materials. Umudike Seeds and its partners, as part of their strategy to formalize the cassava seed system, have established Cassava Seed Entrepreneurs (CSE) along the cassava seed value chain to leverage NRCRI and International Institute of Tropical Agriculture (IITA) breeding activities in developing improved high-quality cassava seed varieties and facilitating access to the same for the farmers",
+      "pdf_url": "https://core.ac.uk/download/651442637.pdf",
+      "page_url": "https://core.ac.uk/works/274716898",
+      "doi": "10.22004/ag.econ.356462",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.163857"
+    },
+    {
+      "id": "d9e211240f64",
+      "source": "CORE.ac.uk",
+      "title": "A Deep Learning Approach to Multi-class and Multi-label Cassava Leaf Disease Detection Using MobileNetV2 and Image Augmentation",
+      "authors": [
+        "Ayogu, Ikechukwu Ignatius",
+        "John, Chika Norah",
+        "Nwokonkwo, Obi Chukwuemeka",
+        "Otuonye, Anthony Ifeanyi"
+      ],
+      "year": "2025",
+      "abstract": "This paper presents the development of a deep learning model using pre-trained models to detect multiple cassava leaf diseases using simultaneous multi-class and multi-label classification. Cassava diseases often occur as single or mixed infections, complicating visual diagnosis critical to food security in tropical regions.Existing models, designed primarily for single-label classification, struggle with overlapping symptoms. To address this, a dataset of 10,000 expert- annotated cassava leaf images was compiled from PlantVillage. The MobileNetV2 model, optimized for mobile deployment, was trained using binary cross-entropy loss with Sigmoid activation for Multi-label classification and Categorical cross-entropy loss with Softmax activation. The model achieved 95% accuracy, outperforming NasNet, demonstrating effective real-time, in-field disease diagnosis. This research advances agricultural AI applications by enabling scalable, mobile-compatible cassava disease detection",
+      "pdf_url": "https://core.ac.uk/download/667408448.pdf",
+      "page_url": "https://core.ac.uk/works/298413316",
+      "doi": "10.52155/ijpsat.v52.1.7405",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.164007"
+    },
+    {
+      "id": "ddb3a6248957",
+      "source": "CORE.ac.uk",
+      "title": "Cassava intercropping systems for enhanced land productivity and farmer livelihoods: A review",
+      "authors": [
+        "Abirami , V",
+        "Davamani, V",
+        "Indu , R C",
+        "Natarajan , S K",
+        "Thangamani , C",
+        "Velmurugan , M",
+        "Venkatachalam , S R"
+      ],
+      "year": "2025",
+      "abstract": "Cassava is a tropical root vegetable from the Euphorbiaceae family, commonly cultivated for its starchy roots. It serves as a significant source of carbohydrates and calories, especially in Africa, where it contributes to more than 65 % of the global cassava production. Due to its long growth duration, broad spacing requirements, and slow early–stage development, this crop presents an opportunity for interplanting with short–duration species, thereby enhancing resource utilisation, land–use efficiency and overall biological productivity. Cassava–based intercropping is widely practised in tropical regions with moderate to high humidity. Intercropping offers several advantages, including enhanced pest control, improved soil health and more effective weed management. Growing cassava alongside short–term crops, such as maize or legumes, can enhance resource utilisation, increase yields and improve the efficiency of land use. The Land Equivalent Ratio (LER) assesses the biological efficiency and economic benefits of intercropping systems about monocultures. Cassava–maize intercropping is an extensively utilized and efficient system, as the crops exhibit complementary growth habits and resource needs. Growing cassava with legumes like cowpea, groundnut and soybean can boost soil fertility via nitrogen fixation, improve weed management and raise total productivity per land area. Intercropping can also reduce the risks associated with monoculture and offer additional sources of income for small landholders.",
+      "pdf_url": "https://core.ac.uk/download/670208495.pdf",
+      "page_url": "https://core.ac.uk/works/301545280",
+      "doi": "10.14719/pst.8409",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.164416"
+    },
+    {
+      "id": "8d067622758e",
+      "source": "CORE.ac.uk",
+      "title": "Identification of epigenetics variations influencing viral resistance in cassava farmers’ field",
+      "authors": [
+        "Landi, Michael"
+      ],
+      "year": "2025",
+      "abstract": "In sub‐Saharan Africa, cassava (Manihot esculenta Crantz) is a key food security crop, providing calories to over 800 million people. It grows well in poor soils and tolerates drought. However, its production is threatened by cassava mosaic disease (CMD), caused by African cassava mosaic virus (ACMV), which can devastate yields. While genetic loci associated with CMD resistance have been identified, the influence of epigenetic regulation on disease resilience remains largely unexplored. This thesis investigates the epigenetic basis for the variation in CMD responses between two farmer’s preferred African cassava cultivars: TMEB693 (tolerant) and TMEB117 (susceptible). In the study, we generated a reference genome of TMEB117 for the epigenetics study. This genome enabled a comparative genomic analysis that revealed a previously unknown ~9.7 Mbp repeat‐rich insertion on chromosome 12. This region is enriched with MUDR‐Mutator transposable elements and chromatin‐regulating genes (HDA14, SRT2), whose presence varied across 16 cassava landraces. Although not directly linked to CMD resistance, this hypervariable region may influence epigenetic plasticity and crop adaptation. Genome‐wide methylation analysis showed that TMEB117 undergoes overall hypomethylation upon infection, resembling the methylation profile of the tolerant genotype (TMEB693). These findings suggest that TMEB117 undergoes virus‐ induced epigenetic reprogramming, but the resulting reduced methylation level may be too low to confer effective tolerance to the virus. In contrast, the stable methylation profile of TMEB693 may reflect a defence state that is constitutively maintained. This study highlights the role of DNA methylation in CMD resistance and establishes a genomic and epigenetic framework for identifying candidate genes and regulatory factors linked to disease resilience. Such knowledge provides a foundation for integrating molecular markers into cassava breeding programs, enabling the development of cultivars with durable CMD resilience and contributing to strengthened food security across sub‐Saharan Africa",
+      "pdf_url": "https://core.ac.uk/download/690439351.pdf",
+      "page_url": "https://core.ac.uk/works/310913091",
+      "doi": null,
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.164638"
+    },
+    {
+      "id": "b41fbaeebf58",
+      "source": "PubMed Central",
+      "title": "A ribodepletion and tagging protocol to multiplex samples for RNA-seq based virus detection: application to the cassava virome.",
+      "authors": [
+        "Otron DH",
+        "Pita JS",
+        "Hoareau M",
+        "Tiendrébéogo F",
+        "Lett JM",
+        "Lefeuvre P"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11796006/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11796006/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947636"
+    },
+    {
+      "id": "46512903d306",
+      "source": "Semantic Scholar",
+      "title": "High-Throughput Field Screening of Cassava Brown Streak Disease Resistance for Efficient and Cost-Saving Breeding Selection",
+      "authors": [
+        "Mouritala Sikirou",
+        "Najimu Adetoro",
+        "Samar Sheat",
+        "Eric M. Musungayi",
+        "Romain Mungangan",
+        "Miafuntila Pierre",
+        "Kayode Raphael Fowobaje, PhD",
+        "I. Dieng",
+        "Zoumana Bamba",
+        "I. Rabbi",
+        "Hapson Mushoriwa",
+        "S. Winter"
+      ],
+      "year": "2025",
+      "abstract": "Cassava brown streak disease (CBSD) remains the most severe threat to cassava production in the Great Lakes region and Southern Africa. Screening for virus resistance by subjecting cassava to high virus pressure in the epidemic zone (hotspots) is a common but lengthy process because of unpredictable and erratic virus infections requiring multiple seasons for disease evaluation. This study investigated the feasibility of graft-infections to provide a highly controlled infection process that is robust and reproducible to select and eliminate susceptible cassava at the early stages and to predict the resistance of adapted and economically valuable varieties. To achieve this, a collection of cassava germplasm from the Democratic Republic of Congo and a different set of breeding trials comprising two seed nurseries and one preliminary yield trial were established. The cassava varieties OBAMA and NAROCASS 1 infected with CBSD were planted one month after establishment of the main trials in a 50 m2 plot to serve as the source of the infection and to provide scions to graft approximately 1 ha. Grafted plants were inspected for virus symptoms and additionally tested by RT-qPCR for sensitive detection of the viruses. The incidence and severity of CBSD and cassava mosaic disease (CMD) symptoms were scored at different stages of plant growth and fresh root yield determined at harvesting. The results from the field experiments proved that graft-infection with infected plants showed rapid symptom development in susceptible cassava plants allowing instant exclusion of those lines from the next breeding cycle. High heritability, with values ranging from 0.63 to 0.97, was further recorded for leaf and root symptoms, respectively. Indeed, only a few cassava progenies were selected while clones DSC260 and two species of M. glaziovii (Glaziovii20210005 and Glaziovii20210006) showed resistance to CBSD. Taken together, grafting scions from infected cassava is a highly efficient and cost-effective method to infect cassava with CBSD even under rugged field conditions. It replaces an erratic infection process with a controlled method to ensure precise screening and selection for virus resistance. The clones identified as resistant could serve as elite donors for introgression, facilitating the transfer of resistance to CBSD.",
+      "pdf_url": "https://doi.org/10.3390/agronomy15020425",
+      "page_url": "https://www.semanticscholar.org/paper/cabf6673661dcb2fd39b899bd968c2efc74e03d6",
+      "doi": "10.3390/agronomy15020425",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:08.479798"
+    },
+    {
+      "id": "84ba7896df27",
+      "source": "CORE.ac.uk",
+      "title": "A ribodepletion and tagging protocol to multiplex samples for RNAsseq based virus detection: Application to the cassava virome",
+      "authors": [
+        "Hoareau, Marie Murielle",
+        "Lefeuvre, Pierre",
+        "Lett, Jean-Michel",
+        "Otron, Daniel",
+        "Pita, Justin S.",
+        "Tiendrebeogo, Fidèle"
+      ],
+      "year": "2025",
+      "abstract": "Background: Cassava (Manihot esculenta, Crantz), is a staple food and the main source of calories for many populations in Africa, but the plant is beset by several damaging viruses. So far, eight families of virus infecting cassava have been identified; the Geminiviridae (ssDNA viruses responsible for cassava mosaic disease, CMD) and Potyviridae (ssRNA + viruses responsible for cassava brown streak disease, CBSD) families being the most damaging to cassava in Africa. In several cassava-growing regions, the co-existence of species and strains from these two families results in a complex epidemiological situation making it difficult to correctly identify the viruses in circulation and delaying the implementation of disease management schemes. Nevertheless, the development of next generation sequencing (NGS) methods has revolutionized plant virus detection and identification. One NGS method that has been successfully used in virus detection and identification is ribodepleted RNA sequencing. Unfortunately, the relatively high cost makes it difficult to upscale this method to large epidemiological surveys and limits its adoption as a diagnostic tool. Results: Here, we develop a high-throughput sequencing protocol, named Ribo-M-Seq, that combines plant rRNA ribodepletion, cDNA synthesis, tagging with a 96 multiplexing scheme and Illumina sequencing. We evaluated the protocol on a series of cassava samples with a known assemblage of viruses. After confirming that the protocol was suitable for ribodepletion, we demonstrated it was possible to detect RNA and DNA viruses via identification of near full-size genomes. Additional phylogenetic analyses confirmed the presence of begomoviruses and ipomoviruses responsible for CMD and CBSD, respectively. We also detected a recently described ampelovirus (Manihot esculenta-associated virus) that was not detected in previous analyses. Conclusions: The use of the Ribo-M-Seq protocol will pave the way for large-scale sample analyses of collections with potentially complex viromes, such as those collected in the West African cassava integrated pest management program",
+      "pdf_url": "http://agritrop.cirad.fr/614116/1/614116.pdf",
+      "page_url": "https://core.ac.uk/works/298789447",
+      "doi": "10.1186/s12985-025-02634-9",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.026122"
+    },
+    {
+      "id": "b28869e61bdb",
+      "source": "PubMed Central",
+      "title": "Evaluating a cassava crop growth model by optimizing genotype-specifc parameters using multienvironment trial breeding data.",
+      "authors": [
+        "Okoma PM",
+        "Kayondo SI",
+        "Rabbi IY",
+        "Moreno-Cadena PL",
+        "Hoogenboom G",
+        "Jannink JL"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12202349/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12202349/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.991906"
+    },
+    {
+      "id": "28b3c904d05b",
+      "source": "PubMed Central",
+      "title": "Performance of four newly released cassava varieties in a fallowed land over two cropping seasons.",
+      "authors": [
+        "Ossai CO",
+        "Ojobor SA",
+        "Ogwuche TO",
+        "Akpeji SC",
+        "Sunday AI",
+        "Diebiru-Ojo EM"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097589/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12097589/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.991961"
+    },
+    {
+      "id": "df7e93810648",
+      "source": "PubMed Central",
+      "title": "Comparative analysis of pattern-triggered and effector-triggered immunity gene expression in susceptible and tolerant cassava genotypes following begomovirus infection.",
+      "authors": [
+        "Sizani BL",
+        "Krinsky K",
+        "Mokoka OA",
+        "Rey MEC"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12136462/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12136462/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.991984"
+    },
+    {
+      "id": "1ed60165f23f",
+      "source": "PubMed Central",
+      "title": "Implementation of a Tunnel System for Scaling-Out High-Quality Cassava Planting Material.",
+      "authors": [
+        "Pérez-Pazos JV",
+        "Fuentes-Cassiani D",
+        "Regino SM",
+        "García JL",
+        "Osorio N",
+        "Espitia A",
+        "Araujo H",
+        "Escobar RH",
+        "Rosero A"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12525939/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12525939/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.992017"
+    },
+    {
+      "id": "7609c6288d39",
+      "source": "CORE.ac.uk",
+      "title": "Resistance classification to bacterial blight (Xanthomonas phaseoli pv. manihotis) in Brazilian cassava (Manihot esculenta) cultivars, clones, and accessions using a novel qualitative ordinal scale",
+      "authors": [
+        "CARVALHO, A. M. S.",
+        "CARVALHO, I. C. B.",
+        "LIMA, H. P. R.",
+        "LOURENÇO JUNIOR, V.",
+        "ROSSATO, M.",
+        "VIEIRA, E. A."
+      ],
+      "year": "2025",
+      "abstract": "This brief scientific communication presents a study that classified the resistance of 11 Brazilian cassava genotypes to bacterial blight (BBB) ​​caused by Xanthomonas phaseoli pv. manihotis using a new ordinal scale (0-8) and the Area Under the Disease Progress Curve (AUDPC) in two trials. No genotype exhibited complete resistance. The results identified three groups (moderately resistant, moderately susceptible, and susceptible) and showed that only BRS 400, BRS 401, and BRS 398 were consistently moderately resistant, highlighting the strong influence of environmental conditions on the results",
+      "pdf_url": "https://core.ac.uk/download/695452761.pdf",
+      "page_url": "https://core.ac.uk/works/313213626",
+      "doi": null,
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:17.619878"
+    },
+    {
+      "id": "88ec3d54d151",
+      "source": "CORE.ac.uk",
+      "title": "Constraints to participatory plant breeding and participatory variety selection of tropical root and tuber crops: A review",
+      "authors": [
+        "Lebot, Vincent",
+        "Viquez Zamora, Carlos"
+      ],
+      "year": "2025",
+      "abstract": "The tropical root and tuber crops (cassava, sweet potato, yams and aroids) share common biological traits. Cultivars are allogamous, heterozygous, with erratic flowering, and are asexually propagated. Breeding is based on phenotypic recurrent selection of genotypes evaluated on-station through successive clonal generations, and through multi-locational trials once there is enough clonal material. The distribution of selected clones to farmers is constrained by their low multiplication rate and the absence of a seed industry. Quality aspects are critical and improved genotypes are often rejected because they do not correspond to the stringent consumers' expectations. Considering the socio-economic characteristics of smallholders, participatory plant breeding (PPB) and participatory variety selection (PVS) seem to be well adapted. This global review covers 35 studies related to 19 projects conducted over the last three decades. It attempts to clarify why PPB and PVS implementation is practically complex. Several constraints are identified: the heterogeneity of the clonal propagules, the need for simple and robust experimental field layouts, the necessary but difficult sensory evaluation, and the absence of breeders and farmers' reward systems. Because of the significant GEI, most conventional breeding programs are now attempting to increase the number of sites as early as the single row and preliminary trials. We suggest that installing early seedling trials in different environments could allow farmers to be involved in the single row trial evaluation and claim ownership on the selected clones. These could be propagated on-farm, further evaluated, and returned to breeders for new cycles",
+      "pdf_url": "http://agritrop.cirad.fr/613756/1/Constraints%20to%20PPB%20and%20PVS%20of%20root%20and%20tuber%20crops%20a%20review%20Lebot%20Viquez%20Zamora%202025.pdf",
+      "page_url": "https://core.ac.uk/works/298789775",
+      "doi": "10.1007/s10681-025-03561-0",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:17.620340"
+    },
+    {
+      "id": "034dc11519c0",
+      "source": "PubMed Central",
+      "title": "Untargeted and targeted metabolomics approaches to characterise, select and advance cassava pre-breeding populations with enhanced whitefly tolerance.",
+      "authors": [
+        "Perez-Fons L",
+        "Bohorquez-Chaux A",
+        "Gomez-Jimenez MI",
+        "Becerra Lopez-Lavalle LA",
+        "Fraser PD"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12109377/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12109377/",
+      "doi": "",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:21.514376"
+    },
+    {
+      "id": "4ea238166972",
+      "source": "PubMed Central",
+      "title": "Reinfection Dynamics of Disease-Free Cassava Plants in Three Agroecological Regions of Côte d'Ivoire.",
+      "authors": [
+        "Seka JSS",
+        "Pita JS",
+        "Kouassi MK",
+        "Amoakon WJ",
+        "Kouakou BSM",
+        "Combala M",
+        "Otron DH",
+        "Essis BS",
+        "Dibi KEB",
+        "Eni AO",
+        "Kouassi NK",
+        "Tiendrébéogo F"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12567664/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12567664/",
+      "doi": "",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:21.514445"
+    },
+    {
+      "id": "b289e4504b00",
+      "source": "PubMed Central",
+      "title": "Metabolomic Analysis of Cassava Cultivars in Response to Sri Lankan Cassava Mosaic Virus Infection by Viruliferous Whiteflies.",
+      "authors": [
+        "Chaowongdee S",
+        "Vannatim N",
+        "Hemniam N",
+        "Pichaiyotinkul P",
+        "Paemanee A",
+        "Siriwan W"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12690255/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12690255/",
+      "doi": "",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:21.514485"
+    },
+    {
+      "id": "ed8818430767",
+      "source": "CORE.ac.uk",
+      "title": "Plant pathogen profiling with the <scp>EpiPvr</scp> package",
+      "authors": [],
+      "year": "2025",
+      "abstract": "Abstract This study introduces a flexible framework for epidemiological profiling of insect‐borne plant pathogens (IBPPs), utilising readily available experimental data. The framework is applicable to most IBPPs transmitted by insects feeding on plant veins, with particular relevance to whitefly‐borne viruses that impact cassava production in sub‐Saharan Africa. The goal of the study was to provide an approach to estimate critical parameters for IBPP epidemics, and to use these estimates to assess epidemic risk in the field. The study employs analyses of access period experimental data to estimate three key parameters underlying IBPP epidemics: (i) the rate of pathogen acquisition by insects, (ii) the rate of plant inoculation by pathogen‐carrying insects and (iii) the rate of loss of infectiousness for pathogen‐carrying insects. These parameters are incorporated into models that allow for the inference of epidemic risk following inoculum introduction in the field. The methods are packaged into the EpiPvr R package, which facilitates rapid implementation and analysis. The EpiPvr R package was applied to analyse whitefly‐transmitted cassava viruses. The results show that a critical whitefly density of approximately greater than 4 per plant is needed for sustained spread of cassava brown streak ipomovirus (henceforth, CBSI) from infected planting material. In contrast, CBSI introductions in whitefly are liable to go extinct even in high‐density whitefly populations. A different picture is uncovered for cassava mosaic begomovirus (henceforth, CMB)—whereby introductions in both plants and whitefly are found to be viable even at very low whitefly densities. This demonstrates significant, actionable, differences in the transmission attributes of these viruses—as uncovered by the EpiPvr package. These findings highlight the utility of the EpiPvr framework for predicting the outcome of pathogen introductions and for guiding targeted disease management strategies. The ability to estimate key parameters and predict epidemic risk enables more informed decision‐making for the control of insect‐transmitted plant diseases, with broader applications for managing plant pests globally in both natural and cultivated systems. </jats:p",
+      "pdf_url": "https://core.ac.uk/download/690626592.pdf",
+      "page_url": "https://core.ac.uk/works/310909676",
+      "doi": "10.1111/2041-210x.70219",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:23.959014"
+    },
+    {
+      "id": "a372ed9ec3f0",
+      "source": "CORE.ac.uk",
+      "title": "Feeding on exudates and leaves of cassava cultivars with varying cyanogenic Potentials: Implications for the Biology of Typhlodromalus aripo, a key biocontrol agent of cassava green mite in Africa",
+      "authors": [
+        "Agboka, Komi",
+        "Hanna, Rachid",
+        "Negloh, Koffi",
+        "Sourassou, Nazer Famah",
+        "Tchabi, Atti"
+      ],
+      "year": "2025",
+      "abstract": "The predatory mite Typhlodromalus aripo, a key biological control agent of the cassava green mite in Africa, is known to feed on cassava exudates and, in the absence of prey, directly on cassava leaves. While cassava cultivars differ greatly in cyanogenic potential (CNP), the consequences of feeding on exudates and leaves from cultivars with different CNP levels for T. aripo biology remain unknown. We conducted laboratory experiments to evaluate several life history parameters of T. aripo on exudates and leaf discs of three cassava cultivars – TME1 (low CNP), TMS91934 (moderate CNP), and TMS82/00661 (high CNP). T. aripo completed its development on exudates of all three cultivars, being faster with higher survival on exudate of TMS82/00661 (6.8 days, 68.2%) compared with TME1 (7.9 days, 53.8%) and TMS91934 (8.2 days, 56.8%). None of the exudates supported oviposition, although adult female survivorship was highest on TMS82/00661. T. aripo was unable to develop beyond the deutonymph stage on the leaf discs of all three cassava cultivars. However, juvenile and adult longevity were greater on TME1 compared with the two other cultivars. Exudates were free of cyanogenic glycosides with similar amino acid concentrations; however, sugar content was twice as high in exudates of TMS8200661 compared with the other cultivars. These findings highlight the importance of cassava exudate quality for predator persistence and biological control success",
+      "pdf_url": "https://core.ac.uk/download/689065671.pdf",
+      "page_url": "https://core.ac.uk/works/310419915",
+      "doi": null,
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:23.959342"
+    },
+    {
+      "id": "d2a2a199842b",
+      "source": "PubMed Central",
+      "title": "Predicting natural enemy efficacy in biological control using ex-ante analyses.",
+      "authors": [
+        "Gutierrez AP",
+        "Ponti L",
+        "Neuenschwander P",
+        "Yaninek JS",
+        "Herren HR"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12748761/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12748761/",
+      "doi": "",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:27.812885"
+    },
+    {
+      "id": "a049a7f9a8ba",
+      "source": "PubMed Central",
+      "title": "Is polyphagy of a specific cryptic Bemisia tabaci species driving the high whitefly populations on cassava in eastern Africa?",
+      "authors": [
+        "Namuddu A",
+        "Malka O",
+        "Seal S",
+        "van Brunschot S",
+        "Kabaalu R",
+        "Omongo C",
+        "Morin S",
+        "Colvin J"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12062101/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12062101/",
+      "doi": "",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:27.813011"
+    },
+    {
+      "id": "1c9f50a99011",
+      "source": "CORE.ac.uk",
+      "title": "Determinants of Adoption of Recommended Cassava Production Practices on Yield and Income among Farmers in Bwari and Kuje Area Council, Abuja, Nigeria",
+      "authors": [
+        "Adamu, B. D.",
+        "Ajibola, B. O.",
+        "Barnabas, T. M.",
+        "Sambo, B. E."
+      ],
+      "year": "2025",
+      "abstract": "The study was aimed at examining and determining the effects of adoption of the recommended cassava production practices (RCPPs) on the yield and income benefit among farmers; as well as the constraints faced by farmers in adoption of the recommended practices. The study used a multi-stage sampling procedure to select 120 registered cassava farmers. Frequencies, percentages, means, and z â€“ test were employed for data analyses. Result of the Z-test revealed that the mean yield of cassava before and after adoption were 3,832 t/ha and 6,387 t/ha respectively; with a differential of 67%. The mean income of farmers before and after the adoption was â‚¦464, 642.00 and â‚¦714, 833. 00 respectively; and the differential mean was 54%. The identified major constraints for low and non-adoption of some of the recommended cassava production practices were limited scale and uneven distribution of farmland, insufficient funds and complex nature of technologies to farmers. It was recommended that technology developers should develop technologies that are simple, cost effective and easily adoptable by farmers. On the other hand, promoters of technology adoption should intensify efforts targeted at improving service delivery and the promotion of the adoption of recommended cassava production practices by the farmers especially those technologies that recorded low levels of adoption. But more than this, it is recommended that the applicable technologies should be appropriate, adaptive, adoptive and sustainable",
+      "pdf_url": "https://core.ac.uk/download/655769888.pdf",
+      "page_url": "https://core.ac.uk/works/279652839",
+      "doi": "10.9734/ajaees/2016/22088",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:30.369808"
+    },
+    {
+      "id": "da1409c9551f",
+      "source": "CORE.ac.uk",
+      "title": "Determinants of market-related parameters considered by small-scale farmers before marketing their produce: a case of cassava farmers in South Africa",
+      "authors": [
+        "Tshishonga, Zwivhuya Osvaldo"
+      ],
+      "year": "2025",
+      "abstract": "Cassava (Manihot esculenta) plays a vital role in enhancing food security due to its resilience to climate change and multipurpose use, such as food to communities, animal feeds, and raw materials for industries. However, small-scale cassava farmers in South Africa encounter a variety of barriers that impede their ability to effectively market their cassava produce. These barriers are influenced by an interplay of market-related, socioeconomic, and institutional factors, as well as challenges related to both production and marketing processes. This study sought to contribute towards the existing knowledge on small-scale farmers' market participation by analysing the socioeconomic and institutional factors influencing market-related parameters considered before selling cassava in the Limpopo, Mpumalanga, and KwaZulu-Natal provinces. Specifically, the study aims to identify and analyse market-related parameters that small-scale cassava farmers consider before selling their produce. Secondly, the study seeks to examine the socio-economic and institutional factors that influence these market-related parameters. Finally, the study analysed production and marketing challenges encountered by small-scale farmers before selling cassava. Using a semi-structured questionnaire, data were gathered from 240 randomly selected small-scale farmers in Limpopo, Mpumalanga, and KwaZulu Natal. Descriptive statistics were used to identify market-related parameters and the challenges encountered by small-scale farmers. On the other hand, a probit regression model was used to analyse the factors influencing the identified market-related parameters. The statistical packages used to summarize and analyse the data were Excel and R version 4.4.1. Study findings reveal that small-scale farmers considered market price and demand as the primary parameters influencing selling decisions, with emergency harvest and peer/cooperative influence playing secondary yet statistically significant roles. Furthermore, the socioeconomic and institutional factors significantly shape decision-making. Female farmers were more likely to prioritize market price, reflecting their dominant role in cassava marketing. Larger farm sizes increased the probability of demand consideration, underscoring economies of scale. Educated farmers demonstrated a higher likelihood of resorting to emergency harvesting, indicating adaptive risk management. Cooperative membership reduced reliance on external influence, highlighting the role of collective bargaining.The identified production-related challenges that hinder farmers' participation in markets, including pests and diseases, weeds, lack of agrochemicals, soil erosion, and limited access to high-quality planting materials. Marketing-related challenge that hinder market participation was limited access to market information lack of government support, measurement issues at the point of sales, bad road networks, and difficulty encountered while harvesting. This study recommends that the government also implement a system that provides farmers with market information to enable them to make informed decisions regarding when and where to sell their products. Farmers should join cooperative farmer groups or clusters to take advantage of collective market opportunities and gain better access to inputs and other resources. Policymakers and government should prioritize investments in rural infrastructure, such as rural roads, especially in production areas and the transport system in general.Thesis (MSc) -- Faculty of Science, School of Natural Resource Science and Management Cluster, 202",
+      "pdf_url": "https://core.ac.uk/download/672680121.pdf",
+      "page_url": "https://core.ac.uk/works/303118702",
+      "doi": null,
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:30.370408"
+    },
+    {
+      "id": "4c0241e462b5",
+      "source": "PubMed Central",
+      "title": "Traits preferences heterogeneity and biofortified cassava varietal adoption among farming households in Southwest, Nigeria.",
+      "authors": [
+        "Akinwole OT",
+        "Kolapo A",
+        "Bamire AS",
+        "Owombo PT"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12592374/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12592374/",
+      "doi": "",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:34.178153"
+    },
+    {
+      "id": "e2c381ed2f49",
+      "source": "PubMed Central",
+      "title": "Mediated pleiotropy drives the negative correlation of total carotenoid and dry matter contents in cassava (Manihot esculenta).",
+      "authors": [
+        "Villwock SS",
+        "Parkes EY",
+        "Mbanjo EGN",
+        "Rabbi IY",
+        "Jannink JL"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12505300/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12505300/",
+      "doi": "",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:34.178189"
+    },
+    {
+      "id": "d75cf8aa2eb1",
+      "source": "CORE.ac.uk",
+      "title": "Employment Effects of The 40% Cassava-Wheat Bread Policy in Nigeria; the Smallholder Model",
+      "authors": [
+        "Ohimain, Elijah I."
+      ],
+      "year": "2025",
+      "abstract": "Aims: The rate of unemployment in Nigeria was 23.9% in 2012. Unemployment is linked to youth restiveness and crime all over the world. In Nigeria, ethnic militias who are mostly youths are threatening the oil and gas industry in the Niger Delta (southern Nigeria), while Islamic militants are threatening agriculture in the north. The government wants to boost employment and wealth creation in Nigeria using the 40% cassava flour inclusion in bread policy, because cassava is locally grown. The employment effects of the cassava bread policy have not been quantified. The aim of this study is to estimate the employment effects of the 40% cassava bread policy. Methodology: The study utilized secondary data for the estimation of employment effects of cassava bread policy in Nigeria. Results: Implementation of the policy could create a demand of 1.3 million tonnes of high quality cassava flour (HQCF), which will require about 5.2 million MT of cassava, which has potential local employment effects. Results show that implementation of the policy could create employment for 260,000 persons in the cassava farming enterprise, 43,333 persons for cassava processing to HQCF, and 3,350 persons for equipment manufacturing. Applying the multiplier effect of 2, the implementation of 40% cassava bread policy could create direct employment of over 613 thousand persons excluding transportation and bread improverâ€™s value chains. Conclusion: The study shows that several people could be employment in the 40% cassava flour inclusion in bread policy",
+      "pdf_url": "https://core.ac.uk/download/655613216.pdf",
+      "page_url": "https://core.ac.uk/works/279652607",
+      "doi": "10.9734/ajaees/2015/16670",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601362"
+    },
+    {
+      "id": "e4187f2f0a20",
+      "source": "CORE.ac.uk",
+      "title": "Future Trends in Cassava Production: Indicators and its Implications for Food Supply in Nigeria",
+      "authors": [
+        "Akinbola, Adeyose Emmanuel",
+        "Ikuemonisan, Edamisan Stephen"
+      ],
+      "year": "2025",
+      "abstract": "The growing demand for cassava and its products has continued to stretch the supply of cassava globally. Nigeria is a leading producer of cassava in the world yet, there are concerns that if appropriate policy strategies are not adopted to increase production, the current fragile situation of food insecurity in Nigeria may be worsened. Besides the increasing number of gigantic cassava-based industries spring up in Nigeria, the rapidly growing population of consumers is another factor that may further disrupt the relatively stable cassava market in Nigeria in the future. Therefore, â€œceteris paribusâ€, the study determined the appropriate quantitative models to forecast the trends in cassava production indictors in Nigeria. Using the historical series (1961 â€“ 2018), 12-year period (2019 -2030) forecasts were made for each of the production indicators as follows: 106 million tonnes (production output), 7.7 tonnes/ha (yield) and 9.6 million hectares (cropped area) in 2030. The study extrapolated the expected food supply from the expected production output in the forecast period using the 2014 FAO estimates of food supply per caput. Thus, in 2030, cassava food supply per caput was found to decline from 267 Kcal/capita/day in 2014 to 239 Kcal/capita/day. The study concludes that despite keeping the future demand of the growing cassava-based industries constant, cassava production is expected to continually increase but future food supply per caput would decline. However, the growing cassava-based industries globally is expected to hugely influence the future cassava market dynamics",
+      "pdf_url": "https://core.ac.uk/download/655613786.pdf",
+      "page_url": "https://core.ac.uk/works/279646205",
+      "doi": "10.9734/ajaees/2021/v39i330546",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601416"
+    },
+    {
+      "id": "66889b0e222c",
+      "source": "CORE.ac.uk",
+      "title": "Determinants of Cassava Output among Small Scale Farmers in Nigeria: A Survey of Akwa Ibom State Farmers",
+      "authors": [
+        "Akpaeti, Aniekan Jim",
+        "Bassey, Nsikan Edet",
+        "Umoh, Idaraesit Uwem"
+      ],
+      "year": "2025",
+      "abstract": "The study employed primary data collected through a multistage sampling technique from 90 respondents to examine the determinants of cassava output in Akwa Ibom State, Nigeria. Data were analyzed using Gross margin analysis, simple descriptive statistics as well as Ordinary Least Square (OLS) regression technique. Findings indicated that educated (75.6%), female (68.9%) farmers, majority who were within the age bracket of 31-40 years, with an average household size and mean farming experience of 6 and 10 dominated cassava production. The average Gross Margin and Net Income of N154,840 and N125,590 per hectare showed that cassava production was profitable. The study further showed that educational level, farm size, household size, farming experience, labour, and extension visit significantly influence cassava output in the study area. Also, high cost of cuttings and other inputs, high cost of labour, uneconomical size holdings, inadequate finance and storage facilities constituted the main cassava production problems in the study area. This informed the need for the government to give subsidy in the form of basic farm inputs to farmers, pursue policies that would enhance access to land, provide storage facilities and extension advice as well as encouraging farmers to take up cassava farming as a profitable venture in the study area as the way out",
+      "pdf_url": "https://core.ac.uk/download/655613313.pdf",
+      "page_url": "https://core.ac.uk/works/276528102",
+      "doi": "10.9734/ajaees/2014/9117",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601454"
+    },
+    {
+      "id": "7482b46bdaa3",
+      "source": "CORE.ac.uk",
+      "title": "A Stochastic Frontier Production Function Approach to Technical Efficiency among Cassava Farmers in Rivers State, Nigeria",
+      "authors": [
+        "Akonye, L.",
+        "Anyanwu, S. O.",
+        "Kalio, A. E.",
+        "Olatunji, S. O."
+      ],
+      "year": "2025",
+      "abstract": "In this study the stochastic frontier production function approach was employed in the empirical analysis of technical efficiency among smallholder cassava farmers in Rivers State, Nigeria. Multistage random sampling technique was used in the data generation exercise. A total of 94 cassava farmers were randomly selected from ten out of the fifteen Upland Local Government Areas of Rivers State, Nigeria, for interview using structured questionnaire. The results showed that there was a significant positive and elastic relationship between output of cassava and farm sizes, family labour, cassava stem cuttings, and depreciated values of implements among cassava farmers in Rivers State. Production elasticity estimates showed that the farmers were experiencing increasing returns to scale (1.27). The significant determinants of technical inefficiency among these farmers include Age, household size and farming experience. The mean technical efficiency of the farms was 70%. This shows that there is still room for the farmers to increase their technical efficiency as they grow older in age. Furthermore, incentives on cassava farming such as subsidized inputs from the governments should be skewed in favor of the older and more experienced farmers",
+      "pdf_url": "https://core.ac.uk/download/655613276.pdf",
+      "page_url": "https://core.ac.uk/works/276521332",
+      "doi": "10.9734/ajaees/2014/7208",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601529"
+    },
+    {
+      "id": "ffe7607c15ea",
+      "source": "CORE.ac.uk",
+      "title": "ECONOMIC ANALYSIS OF CASSAVA PRODUCTION IN OTUKPO LOCAL GOVERNMENT AREA OF BENUE STATE, NIGERIA",
+      "authors": [
+        "E., ADAMS,",
+        "J. P. D., BAKO,",
+        "M. O., EGBEADUMAH,",
+        "O., ABALI,"
+      ],
+      "year": "2025",
+      "abstract": "Cassava is a vital staple crop and a major source of income for rural farmers in Nigeria. This study Analyzes the Economics of Cassava Production in Otukpo Local Government Area of Benue State, Nigeria. The research aimed to describe the socioeconomic characteristics of cassava farmers, estimated the profitability of cassava production, determined the factors influencing production, and identified constraints faced by farmers in the study area.A structured questionnaire was used to collect data from cassava farmers, and descriptive statistics, gross margin, and regression were employed for data analysis. The findings revealed that most cassava farmers in the study area are middle-aged with mean age of 40years, with all respondents having one form of formal education or the other, also (48.3%) had 3-5 household size of persons, and majority (63.3%)&nbsp; had 1-5years of farming experience,80.8% respondents cultivate 0.5 hectares of farm size, 56.3% are male and 67.5%married, 62.5% had contact with extension agents, 99.2% took farming as primary occupations, 60.0% hadaccess to loan, 57.5% got their source of land from family and used personal savings (85.%).The average revenue from cassava production was ₦294,889 leading to an averagegross margin (GM) of ₦198,310 when average variable cost was subtracted from average revenue. The Return per Naira Invested (RNI), calculated as GM/TC, was 2.1, indicating that for every naira invested in cassava production, farmers earned ₦2.10. The multiple regression analysis demonstrated exceptional explanatory power with an R-squared value of 0.9938 and an adjusted R-squared of 0.9931, indicating that the selected variables explain nearly all variation in cassava profitability. From the findings of this study, the following recommendations were drawn, high cost of farm inputs affects profitability, the government should help implement subsidy programs that make these inputs more affordable and accessible to farmers",
+      "pdf_url": "https://core.ac.uk/download/666805649.pdf",
+      "page_url": "https://core.ac.uk/works/297863835",
+      "doi": "10.5281/zenodo.15542791",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601592"
+    },
+    {
+      "id": "fdb6eb2f274d",
+      "source": "CORE.ac.uk",
+      "title": "Effects of Farmersâ€™ Socio-economic Characteristics on their Perception on Cassava Production in Ondo State, Nigeria",
+      "authors": [
+        "Akinnmoyegun, R. A.",
+        "Alfred, S. D. Y.",
+        "Ayodele, O. V."
+      ],
+      "year": "2025",
+      "abstract": "The study examined the effects of farmersâ€™ socio-economic characteristics on their perception on cassava production in of Ondo State. A multistage sampling technique was used to select 120 respondents and a well-structured questionnaire was used to elicit responses on socio - economic characteristics and other relevant variables for the study. Both descriptive and inferential statistics among which mean, Chi-square and Pearson Product Moment Correlation (PPMC), were used to analyse the data. Results showed that the mean age for cassava producers was 43 years and 77.5% were males. Majority of the respondents were married (90.8%) with an average household size of 10 and 85% had formal education. Small farm size was prevalent in the study area with most respondents (60.8%), having less than 2.0 hectares and 57.7% had less than 10 years of farming experience. The average annual income from cassava was â‚¦183,333.33 with an annual average of cassava yield of 711.6 kg. Responses to perception statements by farmers on cassava production had a grand mean of 3.1 and 3.3 mean score for attitudinal statements. The main source of information on cassava production was from co-farmers. Chi-square analysis showed a significant association between farmersâ€™ age (Ï‡2 = 53.3, Ïâ‰¤ 0.00), sex (Ï‡2 = 36.3, Ïâ‰¤ 0.00), marital status (Ï‡2 = 178.9, Ïâ‰¤ 0.00), education (Ï‡2 = 102.3, Ïâ‰¤ 0.00), household size (Ï‡2 = 59.9, Ïâ‰¤ 0.00) except for religion (Ï‡2 = 1.03, Ïâ‰¤ 0.309) and their perception on cassava production. The correlation analysis of income versus perception towards cassava added value showed r-value of 0.280 at 0.01 level of significance. It was therefore, concluded that, socio-economic characteristics of the farmers affected their perception of cassava production and recommended that farmers should embrace value addition so as to increase income generated from cassava production",
+      "pdf_url": "https://core.ac.uk/download/655769909.pdf",
+      "page_url": "https://core.ac.uk/works/279652431",
+      "doi": "10.9734/ajaees/2016/22259",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601676"
+    },
+    {
+      "id": "a1924e48bf48",
+      "source": "CORE.ac.uk",
+      "title": "Measurement of Technical Efficiency of Women Cassava Farmers in Ankpa Local Government Area, Kogi State, Nigeria",
+      "authors": [
+        "Audu, S. I.",
+        "Girei, A. A.",
+        "Umar, H. S."
+      ],
+      "year": "2025",
+      "abstract": "The study was about technical efficiency of women cassava farmers in Ankpa Local Government Area of Kogi State, Nigeria. A simple random sample of 120 women cassava farmers were interviewed with a structured questionnaire and information concerning their socioeconomic attributes, revenue realized and cost incurred in cassava production were obtained. The data were analysed with the use of stochastic frontier Cobb-Douglas production function and the inefficiency model. Results indicated that farm size, family labour, hired labour, equipment depreciation, cassava stems, fertilizers and transportation had positive coefficients and thus influenced cassava output positively.Â Education, household size, farming experience and extension visits increased farmersâ€™ technical efficiency. Many farmers had high technical efficiency. The mean technical efficiency was 76 percent with a maximum of 98 percent technical efficiency. Recommendation made to improve cassava production were making farm inputs available at affordable prices, review of land tenure system, opening up of more credit agencies and increase extension visits among others",
+      "pdf_url": "https://core.ac.uk/download/655613620.pdf",
+      "page_url": "https://core.ac.uk/works/276520169",
+      "doi": "10.9734/ajaees/2020/v38i330328",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601713"
+    },
+    {
+      "id": "210e1d22ba20",
+      "source": "CORE.ac.uk",
+      "title": "Improving yam production in Benin: Variety and quality concerns",
+      "authors": [
+        "Adinsi, Laurent",
+        "Akissoé, Noël H.",
+        "Anihouvi, Eudes",
+        "Dufour, Dominique",
+        "Honfozo, Laurenda",
+        "Hotegni, Francis",
+        "Mbéguié-A-Mbéguié, Didier",
+        "Pede, Pénélope",
+        "Tran, Thierry"
+      ],
+      "year": "2025",
+      "abstract": "Yam (Dioscorea sp.) is a staple food and plays a crucial role in food security across West Africa. It is widely consumed in both rural and urban areas. However, significant challenges threaten, such as declining yields, seed rot, soil fertility loss, as well as climate change. In response, various agricultural research institutions and farmers have adopted strategies to ensure year-round availability of high-quality yam and promote good agricultural practices. This Market Intelligence Brief highlights the innovations and technologies identified through a literature review and field survey conducted among yam producers, traders, and consumers in the following zones in Benin: Dassa, Glazoué, and Tchaourou. The findings revealed major constraints in yam production and processing, especially the seasonal unavailability of preferred varieties such as Laboko, Kodjewe, and Efourou, which are crucial for preparing pounded yam. Other varieties such as Aga and Ofegui are less valued at harvest because of low culinary quality but gain value after a few months of storage. To overcome these challenges and stabilize income, farmers have adopted strategies such as intercropping and the use of drought-tolerant, multi-cycle, and storable yam varieties that meet consumer preferences. These changes imply new directions for breeding programs, such as the following: • Adjusting quality thresholds (e.g., yield) and incorporating new criteria such as storability, ease of seed dissemination, and processability. • Evaluating D. alata hybrids for their potential in pounded yam processing, as some lines show promising agronomic and culinary traits, despite not being initially selected for this use. dried yam chips), and possible solutions resulting from recent advances in applicable innovative technologies (such as new varieties and postharvest storage) and scaling of local solutions",
+      "pdf_url": "http://agritrop.cirad.fr/614890/1/614890.pdf",
+      "page_url": "https://core.ac.uk/works/311085188",
+      "doi": null,
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:42.824206"
+    },
+    {
+      "id": "2464e35d773f",
+      "source": "CORE.ac.uk",
+      "title": "Resource Use Efficiency among Cassava Farmers in Ilesa West Local Government Area of Osun State, Nigeria",
+      "authors": [
+        "Ala, A. L.",
+        "Atiku, A.",
+        "Maikasuwa, M. A.",
+        "Okebiorun, E. O."
+      ],
+      "year": "2025",
+      "abstract": "The study determined the level of resource used efficiency among Cassava farmers in Ilesa West Local Government Area of Osun State, Nigeria. Simple random sampling technique was used to collect data from 50 respondents from four selected wards in the Local Government Area. The data collected were analysed using a descriptive statistics and a production functional analysis. The result shows that 60% of the farmer's age was between 31 and 50 years. Out of which (70%) of the farmers were males while the 60% of the farmers were married with 62% having family sizes ranging from 6 to 10 individuals. Farmers with primary and secondary school education dominated the cassava production activities. The result further shows that 52% of the farmers source their capitals from their savings to finance their activities, while 58% of cassava farmers consider their engagements in cassava production activities as a primary occupation. Most of the cassava farmers (82%) have at least 10 years of experience in cassava production activities. Resource use analysis shows that fertiliser, labour and herbicide were under-utilised while cassava cuttings were over-utilised. It was concluded that cassava producers in the study area were not efficient in their resource utilisation. Thus, the study recommended that cassava farmers in the study area should increase the level of fertiliser, labour and chemical but reduce the quantities of cassava cutting in cassava production",
+      "pdf_url": "https://core.ac.uk/download/655612767.pdf",
+      "page_url": "https://core.ac.uk/works/276731247",
+      "doi": "10.9734/ajaees/2018/40578",
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:42.824310"
+    },
+    {
+      "id": "ddfb20174c6c",
+      "source": "CORE.ac.uk",
+      "title": "Evaluating smallholder farmers’ knowledge, attitude, and practice (KAP) towards cassava production in South Africa",
+      "authors": [
+        "Chaminuka, P.",
+        "Makhura, N.M.",
+        "Mamabolo, M.",
+        "Ngobeni, L.",
+        "Nhundu, K."
+      ],
+      "year": "2025",
+      "abstract": "Maize is an important crop for South African starch industry. The application of starch in the country gradually increases while maize production declines. Therefore, South Africa needs to invest in indigenous starch crops research that contributes to climate-smart and resilient food systems. Cassava (Manihot esculenta Crantz) is one of the key starch crops considered as climate smart crop in Africa. This study determines factors influencing smallholder farmers’ knowledge, attitude and practice (KAP) towards cassava production. The results of the multinomial logistic regression revealed that membership to organisation, age, gender, marital status, experience and level of education in cassava production influenced farmers’ KAP. Moreover, a male farmer is more likely to have high-level knowledge, positive attitude and high-level practice. Majority (57%) of farmers affiliated with an organization are more likely to have positive attitude and high-level practice. The study found that if a farmer’s experience changes by a year, a farmer is more likely to have positive attitude and high-level practice towards cassava production. The study recommends that cassava knowledge distribution should accommodate female farmers. Cassava interventions should be through organisations in order to reach larger audience. The interventions could be cassava workshops, training and field demonstrations. Farmers should be trained on pests and disease management to improve current practice. This also provides an opportunity to establish a cassava value chain and link cassava producers with customers, processors and wholesalers",
+      "pdf_url": "https://core.ac.uk/download/667595408.pdf",
+      "page_url": "https://core.ac.uk/works/298720387",
+      "doi": "10.22004/ag.econ.365879",
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:42.824403"
+    },
+    {
+      "id": "0667d53b7fc5",
+      "source": "CORE.ac.uk",
+      "title": "Constraints to the Adoption of Improved Cassava Varieties among Rural Farmers in Imo State, Nigeria",
+      "authors": [
+        "Ani, A. O.",
+        "Ejiogu-Okereke, E. N.",
+        "Nnadi, F. N.",
+        "Nwakwasi, R. N.",
+        "Umunakwe, P. C."
+      ],
+      "year": "2025",
+      "abstract": "The paper analyzed constraints to the adoption of improved cassava varieties among rural cassava farmers in Imo state, Nigeria. Specifically, it analyzed the sources of information on improved cassava varieties, identified improved cassava varieties planted, determined level of adoption of the improved varieties and identified constraints to the adoption of improved cassava varieties in the state. Multistage sampling technique was used to select a sample of 120 farmers. Data were elicited from the farmers with the aid of structured questionnaire and interview schedule and were analyzed using frequency counts, percentages, mean, and bar charts. Results revealed that majority (92.7%) of the farmers obtained information on improved cassava varieties from farmersâ€™ groups. It also revealed that NR 8082 (91.3%), NR 8083 (76.7%) and TMU 30572 (76.7%) varieties were the most planted. The result further showed that NR 8082 (63.6%), TMS 30572 (57.6%) and NR 8083 (55.0%) cassava varieties were adopted. Inadequate credit facility (M = 4.65), inadequate information (M = 4.47), land tenure system (M = 4.24) and poor government support (M = 4.11) constituted constraints to adoption of improved cassava varieties in the study area. It was recommended that innovative measures should be introduced to enhance the capability of agricultural extension service to carry out its responsibilities, particularly in enhancing adoption of improved cassava varieties in the study area",
+      "pdf_url": "https://core.ac.uk/download/655613207.pdf",
+      "page_url": "https://core.ac.uk/works/279651536",
+      "doi": "10.9734/ajaees/2015/14421",
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:42.824581"
+    },
+    {
+      "id": "0ecff612b081",
+      "source": "CORE.ac.uk",
+      "title": "What Africa eats – the basic foods",
+      "authors": [
+        "Ancharaz, Vinaye Dey",
+        "Ogunkola, Olawale"
+      ],
+      "year": "2025",
+      "abstract": "This chapter examines food production and consumption in Africa in relation to the eight basic foods that we identify as essential for food security on the continent. Two are tubers (cassava and yams), three are cereals (maize, rice and wheat) and three are animal proteins (meat, poultry and fish). Following a comparative overview that situates Africa in relation to world food production, the core sections of the chapter examine temporal and spatial patterns in the production and consumption of the selected basic foods, drawing upon data (FAOSTAT) from the Food and Agriculture Organization of the United Nations (FAO). The chapter concludes with a discussion of ways in which climate change interacts with the basic foods and emerging adaptation and mitigation measures building upon the model of trade, food security and climate change identified in Chapter 2",
+      "pdf_url": "https://core.ac.uk/download/664175203.pdf",
+      "page_url": "https://core.ac.uk/works/295598503",
+      "doi": "10.31389/lsepress.hae.c",
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:42.824721"
+    },
+    {
+      "id": "bb1452450f14",
+      "source": "PubMed Central",
+      "title": "Multi-impacts of climate change and mitigation strategies in Nigeria: agricultural production and food security.",
+      "authors": [
+        "Omokaro GO"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12166404/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12166404/",
+      "doi": "",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:46.403661"
+    },
+    {
+      "id": "01c5143cc60d",
+      "source": "CORE.ac.uk",
+      "title": "Post-harvest handling practices, moisture content, and aflatoxin levels of cassava from selected hammer milling centers in Uganda",
+      "authors": [
+        "Saphan Muzoora"
+      ],
+      "year": "2025",
+      "abstract": "Cassava (Manihot esculenta) is a staple crop of significant economic and nutritional importance in Uganda. However, it is highly perishable, and root tubers are prone to rapid post-harvest deterioration due to microbial contamination. Poor handling practices such as drying on bare ground and improper storage, often contribute to aflatoxigenic fungi proliferation. Aflatoxins, secondary metabolites of these fungi are linked to liver cancer, immune suppression, and stunted growth in humans and animals. Thus, regular ingestion of aflatoxin-laden foodstuffs including cassava poses a serious public health risk. Despite awareness, aflatoxin monitoring in food matrices remains limited, especially in developing countries. This study assessed post-harvest handling practices, moisture content, and aflatoxin contamination and concentration levels in 120 randomly collected cassava samples from eight regional districts of Uganda. Post-harvest handling data were obtained through structured interviews with cassava processors at randomly selected milling centers. Moisture content was analyzed using the Hot-Air Oven, while aflatoxin contamination was determined through Thin Layer Chromatography (TLC). The Competitive-ELISA technique quantified aflatoxin concentrations. Handling practices included sun-drying on bare ground (9%), floor storage (44%), and 74 % of the mill caretakers having reported processing of moldy cassava for human consumption. Milling center caretakers relied on ineffective traditional methods [biting, touching, and breaking tests] and none reported the use of a moisture meter to assess moisture content. Moisture content ranged from 7.14% to 27.63%. Aflatoxins were detected in 99.2% of samples with regional variations in contamination levels. However, total aflatoxin concentrations remained within acceptable limits (10 ppb by UNBS; 20 ppb by FDA-USA; 15 ppb by FAO/WHO). A weak positive correlation between moisture content and aflatoxin levels was obtained, suggesting contamination may have occurred during drying. Despite regulatory compliance, widespread contamination highlights the need for improved post-harvest practices and continued aflatoxin surveillance in foods to safeguard public health",
+      "pdf_url": "https://core.ac.uk/download/666573436.pdf",
+      "page_url": "https://core.ac.uk/works/297760612",
+      "doi": "10.37425/j8bj8s98",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990152"
+    },
+    {
+      "id": "a0ce81c63462",
+      "source": "CORE.ac.uk",
+      "title": "Smallholder Farmers’ Willingness to Reduce Post-Harvest Losses: A Case Study in the Ashanti Region of Ghana.",
+      "authors": [
+        "Addy, Grace Darko",
+        "Kyei, Kofi"
+      ],
+      "year": "2025",
+      "abstract": "Losses of fruit and vegetable products after harvesting place a major constraint on food security in Ghana. Understanding farmers’ willingness is very significant to developing long term policies in reducing post-harvest losses. This paper investigated the factors that contributes to smallholder famers’ willingness to reduce post-harvest loss of fruit and vegetables in Ghana. Employing the binary logistic regression model, the findings revealed factors such as storage facilities, processing facilities and socio-demographic characteristics of farmers such as age, education and years of farming experience were found to be significant in determining farmers’ willingness to reduce post-harvest losses. The paper further emphasized the need for the Ghana government to build more storage facilities within farming communities to enable smallholder farmers store their harvested crop products. Keywords: Post-Harvest Loss, Storage Facilities, Processing Facilities, Ghana. DOI: 10.7176/JBAH/15-1-08 Publication date: May 30th 202",
+      "pdf_url": "https://core.ac.uk/download/666011769.pdf",
+      "page_url": "https://core.ac.uk/works/297353278",
+      "doi": null,
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990466"
+    },
+    {
+      "id": "ad01ab551cf8",
+      "source": "CORE.ac.uk",
+      "title": "Assessment of Gender Mainstreaming in Cassava Production and Utilization among farmers in Benue State, Nigeria",
+      "authors": [
+        "Nwanguma F.C"
+      ],
+      "year": "2025",
+      "abstract": "This study assessed gender mainstreaming in cassava production and utilization among farmers in Benue State, Nigeria, with an emphasis on labor division, access to resources, decision-making, and socio-economic impacts. Using a multi-stage sampling technique, data were collected from 150 respondents through structured questionnaires and analyzed using descriptive and inferential statistics. Findings revealed a strong female participation in cassava-related activities, particularly in planting, weeding, harvesting, and post-harvest processing. However, women faced disparities in land ownership, credit access, and institutional support. Regression results showed that education, training, and use of improved cassava varieties significantly enhanced yield (R² = 0.61), while land ownership and training were major predictors of decision-making participation (Pseudo R² = 0.34). Chi-square analysis revealed a statistically significant relationship between gender and division of labor in cassava farming (?² = 165.04, p &lt; 0.05). Factor analysis identified three major constraints: input/market access, capacity/workforce limitations, and socio-cultural barriers. Despite women’s pivotal role in productivity, only 14% independently decided on cassava earnings. The study concludes that targeted policies addressing education, land rights, training, and socio-cultural limitations are critical to achieving inclusive gender mainstreaming and sustainable agricultural development",
+      "pdf_url": "https://core.ac.uk/download/690806650.pdf",
+      "page_url": "https://core.ac.uk/works/310591913",
+      "doi": "10.63954/wajss.4.2.6.2025",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990628"
+    },
+    {
+      "id": "7b6449ad9052",
+      "source": "CORE.ac.uk",
+      "title": "Rural Women Involvement in Post-Harvest Rice Production Activities in Ekiti State, Nigeria",
+      "authors": [
+        "Ajileye, A.",
+        "Okunlola, J. O.",
+        "Owolabi, O."
+      ],
+      "year": "2025",
+      "abstract": "Women play important roles in food production most especially in the rural areas of Nigeria. The study therefore assessed the involvement of women in post-harvest rice production activities in Ekiti State, Nigeria. A well-structured interview schedule was used to collect primary data from one hundred and twenty (20) women who were rice farmers. The data collected were analyzed using descriptive statistics and inferential statistics. The study revealed that the mean age of the respondents was 41 years. Majority of the respondents were married (90.0%) with an average household size of 6persons. High cost of mechanical threshing machine ( 2.96) and inadequate finance ( 2.66) were the major constraints to respondentsâ€™ involvement in post-harvest rice production activities in the study area. The study recommends that women processors should form cooperative societies to procure combined harvesters, de-stoner, threshers and milling machines so as to reduce the drudgery involved in the processing of rice and rice processors should be given opportunity of financial assistance to procure essential storage equipment for their processing activities",
+      "pdf_url": "https://core.ac.uk/download/655613704.pdf",
+      "page_url": "https://core.ac.uk/works/279645381",
+      "doi": "10.9734/ajaees/2020/v38i930411",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990775"
+    },
+    {
+      "id": "9a3dbfdc3e98",
+      "source": "CORE.ac.uk",
+      "title": "Determinants of post-harvest losses of tomato value chain in Ikire, Osun state, Nigeria.",
+      "authors": [
+        "Luvhengo, Usapfa",
+        "Nxumalo, Khulekani",
+        "Oyesuntimi, Oyewale J."
+      ],
+      "year": "2025",
+      "abstract": "Food loss, especially along the post-harvest food supply chain, have been identified as one of the major causes of food shortage in most countries and in Nigeria particularly. Vegetable farmers such as tomatoes farmers often record great number of losses in produce which has been referred to as wastage of resources. This study examines the determinants of post-harvest losses of the tomato value chain in Ikire, Osun State, Nigeria. The analytical tools used in this study include descriptive statistics, Cobb Douglas production function and Kendall’s Concordance Coefficient. Regarding the demographic characteristics of farmers, the results revealed that 17.5% were artisans, 13.8% civil servants, 35% full-time farmers, 8.8% public transporters and 20% traders. This is an indication that most respondents were involved in other activities not related to farming and marketing of farm products. The findings from the Cobb Douglas production function show that variables, such as education (coefficient =-0.308: P=0.021), size of household (coefficient =-0.255: P<0.05), total amount of harvest = 1.844: P<0.05) and selling price (coefficient -1.766: P<0.05) were major determinants of farm-level losses of tomatoes. The study recommends that farmers are to seek technical and financial information from various institutions on credit facilities and technical support. The use of modern tools and facilities will help improve farmer’s efficiency and reduce post-harvest losses caused by mechanical factors",
+      "pdf_url": "https://core.ac.uk/download/667270634.pdf",
+      "page_url": "https://core.ac.uk/works/298721360",
+      "doi": "10.22004/ag.econ.364808",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990942"
+    },
+    {
+      "id": "46d62682ceff",
+      "source": "PubMed Central",
+      "title": "Navigating the Parasitic Landscape: Insights into Infection Patterns and Public Health Strategies in West Africa.",
+      "authors": [
+        "Ayeh-Kumi PF",
+        "Tetteh-Quarcoo PB",
+        "Aryee INA",
+        "Baddoo PNA",
+        "Ocansey JT",
+        "Otoboah MK"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12116141/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12116141/",
+      "doi": "",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:52.564442"
+    },
+    {
+      "id": "240aef8673e6",
+      "source": "Semantic Scholar",
+      "title": "Linking Soil Fertility and Production Constraints with Local Knowledge and Practices for Two Different Mangrove Swamp Rice Agroecologies, Guinea-Bissau, West Africa",
+      "authors": [
+        "Matilda Merkohasanaj",
+        "Nuno Cortez",
+        "Cristina Cunha-Queda",
+        "Anna Andreetta",
+        "Viriato S. I. Cossa",
+        "F. Martín-Peinado",
+        "M. Temudo",
+        "Luis F. Goulao"
+      ],
+      "year": "2025",
+      "abstract": "Mangrove swamp rice (MSR) production is critical for the diet of small farmers of coastal Guinea-Bissau. In mangrove swamp agroecosystems, rice is grown during the rainy season when freshwater and nutrients are abundant. However, small-scale farmers face challenges like unpredictable rainfall and rising sea levels, which increase soil salinity and acidity. This study aims to assess soil physical–chemical properties, paired with farmers’ local practices, to evaluate fertility constraints, and to support sustainable soil–plant management practices. This co-designed research contributes to filling a gap concerning the adoption of sustainable agricultural practices adapted to specific contexts in West Africa. In two regions, Oio (center) and Tombali (south), rice yields were measured in semi-controlled trials both in two agroecological settings: Tidal Mangrove (TM) and Associated Mangrove (AM) fields. 380 soil samples were collected, and rice growing parameters were assessed during the 2021 and 2022 rice sowing, transplanting, and flowering periods. Principal Component Analyses (PCA) and Multivariate Regression Analysis (MRA) were applied to understand trends and build fertility proxies in predicting yields. Significant spatial and temporal variability in the soil properties between agroecologies was found. Salinity constraints in Oio TMs limit production to an average of 110 g/m2, compared to 250 g/m2 in Tombali. Yield predictions account for 81% and 56.9% of the variance in TMs and AMs, respectively. Variables such as organic matter (OM), nitrogen (N), potassium (K), and precipitation positively influence yields, whereas sand content, pH, and iron oxides show a negative effect. This study advances the understanding of MSR production in Guinea-Bissau and underscores the importance of incorporating farmers’ knowledge of their diverse and complex production systems to effectively address these challenges.",
+      "pdf_url": "https://doi.org/10.3390/agronomy15020342",
+      "page_url": "https://www.semanticscholar.org/paper/8dd05dbc0ce5ac9ae393af2c634647d51ac1c72d",
+      "doi": "10.3390/agronomy15020342",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:54.769736"
+    },
+    {
+      "id": "5ee74ca7ec89",
+      "source": "CORE.ac.uk",
+      "title": "Socioeconomic and Biophysical Analyses of Food Crop Production in Mbiame Sub-Division, North West Region, Cameroon",
+      "authors": [
+        "Eric Kongnso, Moye",
+        "Jaidzee, Lukong Christian"
+      ],
+      "year": "2025",
+      "abstract": "This study was undertaken to analyses the impacts of multiple socioeconomic and biophysical factors influencing food crop production in Mbiame, North West Region of Cameroon. To show this, we used a comprehensive data of socioeconomic and biophysical environment to investigate their potential determinants of food crop output. An assessment on the trend in yields showed a general decreased with soya beans (14.29 percent), maize (18.57 percent), groundnut (18.57 percent), beans (17.14 percent), cocoyam (8.57 percent), Irish potato (14.29) and cassava (8.57). A cause evaluation analysis was undertaken through a farmer participatory approach (with 150 questionnaires) and focus group discussion (Njanawa womenâ€™s group, mbohnso maize producers, Rifem common initiative group, Mbohchari farmers group and Ngorin farmers group); with a 69.3 percent acceptance that socioeconomic and biophysical factors are responsible for food crop fluctuation",
+      "pdf_url": "https://core.ac.uk/download/655612765.pdf",
+      "page_url": "https://core.ac.uk/works/276731270",
+      "doi": "10.9734/ajaees/2018/41642",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.742582"
+    },
+    {
+      "id": "da6bd9edc0ab",
+      "source": "CORE.ac.uk",
+      "title": "Land use effects on soil properties and carbon stocks of agricultural and agroforestry landscapes in a rainforest zone of Nigeria",
+      "authors": [
+        "Agele, Samuel",
+        "Ogunleye, Abel"
+      ],
+      "year": "2025",
+      "abstract": "This study examined the impacts of land use on the physical and chemical properties of soils of land use types along agroforestry and agricultural landscapes in a rainforest zone of Nigeria. The land use systems are forest, agroforestry, fallow, and ornamental plant fields in addition to permanent crop fields (cocoa, oil palm, and citrus) and annual crop fields (maize). Profile pits were dug on the land use types and samples were collected 0&ndash;20 cm and 20&ndash;50 cm for laboratory analysis. Soil samples were collected from undisturbed soil and profile pits for bulk density and moisture content determination following standard analytical procedures. Among the land use types, physical properties (sand, clay, soil bulk density) and chemical properties (soil pH, SOC, total N, P, K, Ca, Mg, and CEC) differed significantly. Bulk density, pH, SOC, total, and stocks of SOC and N differed statistically for 0&ndash;20 and 20&ndash;50 cm soil depths with downward increases in N and SOC stocks along sampling depth. Permanent croplands (forest and agroforestry fields) had higher soil pH, SOC, total N, and CEC, while arable crop fields had relatively lower pH, SOC, TN, P, K, Ca, Mg, and CEC. Arable fields had significantly lower C and N stocks within 50 cm compared with permanent crop fields, which may be attributed to continuous tillage by the smallholder farmers and soil erosion-enhanced SOC and N removal from top soil. For both permanent and annual crop fields, SOC and total N stocks ranged from 5.75 to 3.12 kg/m2 for 0&ndash;20 cm depths and 2.44 to 1.93 kg/m2 for deeper (20&ndash;50 cm) layers. Relative to forest soil, stocks of SOC in the surface soils (0&ndash;20 cm) decreased in the order: agroforestry &gt; ornamental plant field &gt; cocoa &gt; fallow land &gt; citrus &gt; oil palm &gt; annual cropping system. Following this decreasing order, soil deterioration indices are equivalent to 27% &gt; 28% &gt; 30% &gt; 31% &gt; 32% &gt; 34% &gt; 38% compared with forest soil, respectively. Strong significant correlations (p &lt; 0.05) were observed between SOC and TN stocks and some soil properties (bulk density, clay contents, pH, and CEC) with R2 values ranging from 1.0 to 0.85. It is concluded that the soil's physical and chemical properties and carbon storage potential differed among the land uses of the study site",
+      "pdf_url": "https://core.ac.uk/download/655462229.pdf",
+      "page_url": "https://core.ac.uk/works/276386170",
+      "doi": "10.54517/ama2964",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.742825"
+    },
+    {
+      "id": "820e2398f153",
+      "source": "CORE.ac.uk",
+      "title": "GIS-based approach in land suitability evaluation for maize (Zea mays) and cassava (Manihot esculenta) production in Nsukka local government area of Enugu State",
+      "authors": [
+        "Asadu, Charles Livinus Anija",
+        "Awaogu, Chukwuebuka Edwin",
+        "Ebido, Nancy Ekene",
+        "Jidere, Chika Mike",
+        "Umeugochukwu, Obiageli",
+        "Umeugokwe, Chigozie Pascal",
+        "Uroawuchi, Ihuoma Eileen",
+        "Uzoh, Ifeyinwa Monica"
+      ],
+      "year": "2025",
+      "abstract": "Agriculture remains a cornerstone of economic development, food security, and the livelihoods of rural communities in sub-Saharan Africa. This study employed a parametric evaluation approach to assess the suitability of soils in the Nsukka Local Government Area (LGA) of Enugu State, Southeastern Nigeria, for cultivating maize (Zea mays) and Cassava (Manihot esculenta) using the Geographical Information System (GIS). The study applied the FAO land evaluation framework using systematic soil sampling, laboratory analyses, and GIS mapping. A total of thirty geo-referenced soil samples from the surface (0-20 cm) were gathered in triplicate across Nsukka LGA. Climatic and topographic data were integrated with soil parameters to assess suitability. Thematic maps were developed and overlaid to generate suitability classes for maize and cassava using the ArcGIS software. The climate characteristics were highly suitable for crop production. Topography (slope) and soil characteristics (texture, organic carbon, and base saturation) were the most limiting factors for both crops. The maps showed that 6.18% of the study region was highly suitable, while 93.82% was moderately suitable for maize production. The study region was entirely suitable for cassava cultivation. These results support the recommendation for crop-specific land-use planning and targeted soil management practices to improve maize productivity and leverage cassava's resilience in marginal soils",
+      "pdf_url": "https://core.ac.uk/download/690989790.pdf",
+      "page_url": "https://core.ac.uk/works/311043372",
+      "doi": "10.20961/stjssa.v22i2.101534",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.742993"
+    },
+    {
+      "id": "c334a149a37e",
+      "source": "PubMed Central",
+      "title": "Enhancing Plant Resistance to Sri Lankan Cassava Mosaic Virus Using Salicylic Acid.",
+      "authors": [
+        "Pattanavongsawat C",
+        "Malichan S",
+        "Vannatim N",
+        "Chaowongdee S",
+        "Hemniam N",
+        "Paemanee A",
+        "Siriwan W"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12029932/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12029932/",
+      "doi": "",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:00.457674"
+    },
+    {
+      "id": "dc4c94eab106",
+      "source": "PubMed Central",
+      "title": "Importance of yam in the role of agrobiodiversity in Mayombe and Batéké Plateau ecozones in Democratic Republic of Congo.",
+      "authors": [
+        "Vambi BN",
+        "Audet P",
+        "Blaney S",
+        "Nyange MN",
+        "Khasa DP"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11961697/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11961697/",
+      "doi": "",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:00.457696"
+    },
+    {
+      "id": "b0d9cb0b560f",
+      "source": "CORE.ac.uk",
+      "title": "Nutrition, breeding and biotechnology of leguminous root crops for food security: Yam bean, African yam bean and Winged bean",
+      "authors": [
+        "Alex, A V",
+        "Ashwini, A",
+        "Daniel, B A",
+        "Gomathi , S",
+        "Murugesan, P",
+        "Perinba, S C",
+        "Sujatha, K",
+        "Thangamuniyandi, M",
+        "Venudevan, B"
+      ],
+      "year": "2025",
+      "abstract": "Yam bean (Pachyrhizus spp.), African yam bean (Sphenostylis stenocarpa) and winged bean (Psophocarpus tetragonolobus) are protein- and carbohydrate-rich leguminous root crops with significant potential for food security and industrial applications. Yam bean (P. erosus) has potential to yield storage root between 120 - 145 t/ha, with a starch content of 45-55 %, while its seeds contained 29.2 % - 32.1 % protein and 14.09 % - 18.91 % crude fat, making it a nutritionally valuable leguminous tuber crop​. Advances in its breeding included SSR markers for diversity assessment, rotenone-free cultivars and interspecific hybridization. African yam bean is cultivated across West and Central Africa, with storage root yields reaching up to 80 t/ha and seed yields ranging from 0.4 to 2.8 t/ha, while its tubers contained 16 % protein and 68 % carbohydrates and seeds provided 37 % protein and 64 % carbohydrates. Recent genetic improvements included early-maturing varieties (120 - 150 days), SNP markers for yield selection and enhanced disease resistance against anthracnose and rust. Winged bean produced tuber yields of 15.5 t/ha and seed yields up to 4.0 t/ha, with seeds containing 28 % - 45 % protein and 14 % - 20.4 % fat, while tubers offer 12.26 % - 19.07 % protein and served as a carbohydrate-rich food source. Genetic advancements in marker-assisted selection (MAS), QTL mapping (qPL1, qSS2, qFC3) and mutation breeding (gamma irradiation 100 - 400 Gy) had improved productivity. Additionally, the tissue culture protocol for winged bean seeds was optimized using MS media supplemented with 2.0 mg/L BAP and 0.5 mg/L NAA, resulting in 92 % shoot regeneration. Future research is recommended to focus on genome editing, polyploid breeding, post-harvest optimization and functional food applications to enhance crop utilization and sustainability",
+      "pdf_url": "https://core.ac.uk/download/670208700.pdf",
+      "page_url": "https://core.ac.uk/works/301545016",
+      "doi": "10.14719/pst.9638",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:02.612226"
+    },
+    {
+      "id": "2b974a25e469",
+      "source": "CORE.ac.uk",
+      "title": "Evaluation of Essential Oils for the in Vivo Management of Fusarium Tuber Rot Disease of White Yam (Dioscorea rotundata Poir)",
+      "authors": [
+        "Dania, Victor Ohileobo",
+        "Onwuta, Obiora Albert"
+      ],
+      "year": "2025",
+      "abstract": "ليام هو محصول اقتصادي مهم يزرع على نطاق واسع في أفريقيا والقارات شبه الاستوائية الأخرى. ومع ذلك، فإن زراعته مقيدة بخسائر كبيرة في محصول ما بعد الحصاد في الدرنات والبذور المخصصة للزراعة في الموسم التالي بسبب العفن الناجم عن الميكروبات. تم تقييم الزيوت العطرية (EOs) لثلاثة نباتات، Cymbopogon nardus و Ocimum gratissimum و Citrus sinensis من حيث تركيبها الكيميائي النباتي وفعاليتها في إدارة مرض العفن اللين Fusarium في اليام الأبيض (Dioscorea rotundata Poir). تم تحليل المكونات الكيميائية وتحديد كميتها باستخدام كروماتوغرافيا الغاز-مطياف الكتلة (GC-MS) وكروماتوغرافيا الغاز-كاشف التأين اللهبي (GC-FID). كان التصميم التجريبي للتجربة الحية عبارة عن عامل 15 × 3 × 3 في تصميم عشوائي تمامًا مع ثلاث مكررات، والتي تضمنت خمسة عشر عزلة من Fusarium oxysporum وثلاثة زيوت عطرية وثلاثة تركيزات. كانت المركبات الرئيسية الموجودة في الزيوت العطرية لـ C. nardus وO. gratissimum وC. sinensis هي جيرانيول (51.73٪) والثيمول (50.52٪) والليمونين (45.84٪) على التوالي. انخفض تطور العفن في الدرنات الملقحة والمعالجة بشكل ملحوظ (p &lt;0.05) بنسبة 9.3 -16.4٪ و10.1-17.6٪ و10.2-18.3٪ على التوالي عند تركيز 0.8 مل / مل من الزيوت العطرية. تشير فعالية الزيوت العطرية في هذه الدراسة إلى إمكاناتها كمبيدات حيوية للفطريات في إدارة مرض العفن اللين فيوزاريوم في البطاطا البيضاء.Yam is an important economic crop that is widely cultivated in Africa and other sub-tropical continents. Its cultivation is, however, constrained by huge postharvest yield losses in tubers and setts meant for next season planting due to microbial-induced rot. The essential oils (EOs) of three botanicals, Cymbopogon nardus, Ocimum gratissimum and Citrus sinensis were evaluated for their phytochemical composition and efficacy in the management of Fusarium soft rot disease in white yam (Dioscorea rotundata Poir). Chemical constituents were analyzed and quantified using gas chromatography-mass spectrometry (GC-MS) and gas chromatography-flame ionization detectors (GC-FID). The experimental design for the in vivo trial was a 15×3×3 factorial in completely randomized design with three replications, which comprised fifteen isolates of Fusarium oxysporum, three EOs and three concentrations. Geraniol (51.73%), thymol (50.52%) and limonene (45.84%) were the major compounds found in C. nardus, O. gratissimum and C. sinensis EOs, respectively. Rot development in inoculated but treated tubers was significantly (p&lt;0.05) reduced by 9.3 -16.4%, 10.1-17.6% and 10.2-18.3%, respectively at 0.8 ml/ml EO concentration. The efficacy of the EOs in this study indicates their potential as biofungicides in the management of Fusarium soft rot disease in white yam",
+      "pdf_url": "https://core.ac.uk/download/694802919.pdf",
+      "page_url": "https://core.ac.uk/works/313579021",
+      "doi": "10.35516/jjas.3795",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:02.612534"
+    },
+    {
+      "id": "26510db4f3c9",
+      "source": "CORE.ac.uk",
+      "title": "Preservative Potential of Cussonia barteri Seed Essential Oil against Fungal Spoilage in Yams (Dioscorea rotundata)",
+      "authors": [
+        "Eziamaka, Afam-Ezeaku, Chikaodili",
+        "Mmesomachukwu, Chukwuekee, Miracle",
+        "Nkiruka, Eze, Hope",
+        "Nnedimma, Achugbu, Adaeze",
+        "Ozioma, Nwakuche, Adaugo"
+      ],
+      "year": "2025",
+      "abstract": "This study investigated the preservative potential of essential oil extracted from Cussonia barteri seeds. The physicochemical properties of the oil, including pH, specific gravity, color, and aroma, were characterized and its antifungal activity against three fungal species (Aspergillus spp, Penicillium spp, and Mucor spp) associated with yam spoilage was evaluated, using In vitro assays. The results showed that the essential oil had a pH of 5.2, specific gravity of 0.85, and a mild, subtle aroma. The oil exhibited antifungal activity against the three fungal species, with the highest activity observed at a concentration of 500mg/ml. The minimum fungicidal concentration of the essential oil was also determined. The study concludes that the essential oil from Cussonia barteri seeds has the potential to serve as a natural preservative, thereby extending the shelf life of yams and reducing post-harvest losses. Further research is recommended to evaluate the oil's stability, toxicity, and regulatory compliance before commercial use. This study contributes to the development of natural preservative systems for sustainable food preservation methods",
+      "pdf_url": "https://core.ac.uk/download/638382821.pdf",
+      "page_url": "https://core.ac.uk/works/169376518",
+      "doi": "10.56557/ajaas/2025/v8i156",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:02.612600"
+    },
+    {
+      "id": "5d60bb36954d",
+      "source": "CORE.ac.uk",
+      "title": "CONSTRAINTS AND PROSPECTS OF PLANTAIN MARKETING IN OWO LOCAL GOVERNMENT AREA, ONDO STATE, NIGERIA",
+      "authors": [
+        "Ifejirika, C.A.",
+        "Kareem, B.",
+        "Mkpado, M.",
+        "Nwofoke, C."
+      ],
+      "year": "2025",
+      "abstract": "The study examined the constraints and prospects of plantain marketing in Owo Local Government Area of Ondo State, Nigeria. The factors considered include socio-economic characteristics of plantain marketers, marketing channels, costs and returns, constraints and prospects of plantain marketing. Multistage sampling technique was used to select 75 plantain marketers. Primary data were collected using a wellstructured questionnaire. The data were analysed using descriptive statistics and budgetary analysis. The results showed that 70.7% of the respondents were female and married. They were between 31and 40years (37.3%) and had at least secondary education (52.0%). Thirty seven percent (37.3%) of the respondents sold their plantain to retailers, 30.7% of them sold to final consumers, 28.0% sold to wholesalers and the remaining 4.0% sold theirs to processors. The results further revealed that plantain market in the study area is a perfect competitive market. The results showed that plantain marketing is a profitable business with a Gross Margin of ₦231, 637, net margin of ₦132. 971, and marketing margin of 25%. Hence, plantain marketing has a good prospect. The study recommends that government should provide good road networks and processing facilities for the marketers",
+      "pdf_url": "https://core.ac.uk/download/655612722.pdf",
+      "page_url": "https://core.ac.uk/works/276730892",
+      "doi": "10.22004/ag.econ.356885",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:02.612675"
+    },
+    {
+      "id": "f3fa705bea60",
+      "source": "PubMed Central",
+      "title": "Genome-wide association study identifies novel genes for plant architecture and yield traits in cassava (Manihot esculenta Crantz).",
+      "authors": [
+        "Olayinka AF",
+        "Dzidzienyo DK",
+        "Mbanjo EGN",
+        "Offei SK",
+        "Tongoona PB",
+        "Danquah EY",
+        "Egesi C",
+        "Rabbi IY"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12457381/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12457381/",
+      "doi": "",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:06.200925"
+    },
+    {
+      "id": "a93b70e858fc",
+      "source": "PubMed Central",
+      "title": "Evaluation of improved cassava genotypes for fresh root yield and yield components in demand creation trial.",
+      "authors": [
+        "Onyenali TC",
+        "Ogwuche TO",
+        "Onyeka J",
+        "Diebiru-Ojo EM",
+        "Ikechukwu I",
+        "Abah SP",
+        "Okwuonu I",
+        "Ameh EA",
+        "Sanni L",
+        "Kulakow AP",
+        "Egesi CN"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12179145/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12179145/",
+      "doi": "",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:06.201074"
+    },
+    {
+      "id": "fc0c8063e620",
+      "source": "CORE.ac.uk",
+      "title": "Investigating Human Perception on Extent of Postharvest Spoilage of Potato in Two Local Government Areas in Ogun State, Nigeria.",
+      "authors": [
+        "Bamigboye, Samuel",
+        "Jimoh, Muhali",
+        "Senjobi, Comfort",
+        "Togunwa, Olabode"
+      ],
+      "year": "2025",
+      "abstract": "Potato (Solanum tuberosum L.) is a globally important crop that plays a vital role in providing food and income for many populations. Several factors have been identified as limiting the realization of food security in many countries around the world. Increasing food availability thus involves not only increasing agricultural productivity, but also reducing food losses. This study focused on evaluating the incidence of potato postharvest spoilage among local store owners in Ijebu North and Ijebu Ode local governments using a descriptive design methodology. Supermarkets and local store owners in Ijebu North and Ijebu Ode local governments were included as participants, and data was collected using structured questionnaires. A sample size of 150 respondents was used; the collected data were analysed using descriptive statistics in SPSS. The findings of the study indicated that potato postharvest spoilage predominantly occurs during the wet seasons. It was observed that proper handling of potatoes during storage and the use of suitable storage areas can help reduce the incidence of potato rot diseases. In conclusion, Potato rot disease is a significant problem for potato farmers in Nigeria, and it can have devastating effects on their livelihoods. The disease has the potential to reduce crop yields, deteriorate potato quality, and even lead to complete crop failure. Therefore, implementing appropriate measures such as proper handling and proper storage practices are crucial for mitigating the occurrence and impact of potato rot diseases thus promoting food security in Nigeria",
+      "pdf_url": "https://core.ac.uk/download/656617503.pdf",
+      "page_url": "https://core.ac.uk/works/289683845",
+      "doi": "10.62050/fjst2025.v9n1.458",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:08.456181"
+    },
+    {
+      "id": "edcaab4a31fc",
+      "source": "CORE.ac.uk",
+      "title": "Adoption of Improved Sweet Potato Production Technologies among Small-scale Farmers in South East, Nigeria",
+      "authors": [
+        "Madukwe, M. C.",
+        "Mbah, E. N.",
+        "Nwalieji, H. U.",
+        "Okeke, M. N."
+      ],
+      "year": "2025",
+      "abstract": "The study was carried out to determine adoption of improved sweet potato production technologies among small-scale farmers in South East, Nigeria. Data were collected from a sample of 100 respondents using questionnaire. Percentage, mean score and multiple linear regression were used for data analysis. Results showed that majority (64.0%) of the respondents were male, married (85.0%) with a mean age of 55 years, having 81.0% of the respondents with a farming experience of 10-19 years. A greater percentage of the sweet potato producers sourced information on time of planting (55.0%), planting spacing (46.0%) and weeding (37.0%) from research institute while 36.0% sourced information on fertilizer application from fellow farmers. Adoption of improved sweet potato production technologies by producers in the study area included use of improved varieties (79%), planting spacing/distance used (81%), vine cutting (81%), fertilizer application (400 kg/ha, NPK 15:15:15) (91%), pest control (66%), harvesting (77%) and storage method (51%). The study recommended the need for awareness campaign by extension agents, public health agencies, nutritionists and non-governmental organizations on the availability of these sweet potato varieties that produce high yields for better returns. Efforts of government and non-governmental organizations are needed in encouraging sweet potato producers to adopt improved technologies through conduct of practical oriented training programmes, provision of suitable and necessary incentives and technologies in order to increase production and income",
+      "pdf_url": "https://core.ac.uk/download/655613563.pdf",
+      "page_url": "https://core.ac.uk/works/276518838",
+      "doi": "10.9734/ajaees/2019/v37i430279",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:08.456472"
+    },
+    {
+      "id": "3607dd01d0e2",
+      "source": "PubMed Central",
+      "title": "Identification of peptidome-based biomarkers of cassava mosaic disease resistance in different cassava varieties.",
+      "authors": [
+        "Siriwan W",
+        "Charoenlappanit S",
+        "Phaonakrop N",
+        "Thaisakun S",
+        "Roytrakul S"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11993728/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11993728/",
+      "doi": "",
+      "query": "cassava CMD Nigeria resistance",
+      "scraped_at": "2026-05-19T18:21:12.018066"
+    },
+    {
+      "id": "9807b70a18fa",
+      "source": "PubMed Central",
+      "title": "Development of DNA markers for assisted selection of cassava resistant to cassava mosaic disease (CMD).",
+      "authors": [
+        "Tokunaga H",
+        "Nhan PT",
+        "Huong PT",
+        "Anh NH",
+        "Huong LTM",
+        "Hoa TM",
+        "Trang NTH",
+        "Tung NB",
+        "Thuy CTL",
+        "Zhang X",
+        "Seki M",
+        "Ham LH"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12395196/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12395196/",
+      "doi": "",
+      "query": "cassava CMD Nigeria resistance",
+      "scraped_at": "2026-05-19T18:21:12.018186"
+    },
+    {
+      "id": "0c1c0b25926f",
+      "source": "PubMed Central",
+      "title": "Comparative transcriptomic profiling of field-grown cassava genotypes across season transitions.",
+      "authors": [
+        "Webber-Birungi M",
+        "Iboyi JE",
+        "Alexandersson E",
+        "Gisel A",
+        "Stavolone L"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12639095/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12639095/",
+      "doi": "",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:20.085001"
+    },
+    {
+      "id": "ab4f6eb8de08",
+      "source": "PubMed Central",
+      "title": "Chromosome-level genome assemblies of Thai cassava ecotypes (Manihot esculenta & Manihot glaziovii).",
+      "authors": [
+        "Beier S",
+        "Bolger ME",
+        "Chanvivattana Y",
+        "Bolger AM",
+        "Schmidt MH",
+        "Leelapon O",
+        "Rakmit R",
+        "Changmai K",
+        "Ruayreun R",
+        "Srithundon S",
+        "Totaiya D",
+        "Sitchanukrit B",
+        "Usadel B",
+        "Wongtiem P",
+        "Amawan S",
+        "Wojciechowski T"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12485058/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12485058/",
+      "doi": "",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:20.085018"
+    },
+    {
+      "id": "e38763ed0b01",
+      "source": "PubMed Central",
+      "title": "Enhancing cassava yield value and profitability through Tithonia diversifolia and cow dung applications in a tropical derived savanna Alfisol.",
+      "authors": [
+        "Adekiya AO",
+        "Faronbi OA",
+        "Adekiya SM",
+        "Oloniluyi AO",
+        "Lawal TE"
+      ],
+      "year": "2025",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12663331/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12663331/",
+      "doi": "",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:20.085035"
+    },
+    {
+      "id": "1c6f2b1d94a2",
+      "source": "PubMed Central",
+      "title": "Current and future scenarios of suitability and expansion of cassava brown streak disease, Bemisia tabaci species complex, and cassava planting in Africa.",
+      "authors": [
+        "Sikazwe G",
+        "Yocgo REE",
+        "Landi P",
+        "Richardson DM",
+        "Hui C"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11146326/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11146326/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848158"
+    },
+    {
+      "id": "552cd64327e5",
+      "source": "PubMed Central",
+      "title": "Cassava Breeding and Cultivation Challenges in Thailand: Past, Present, and Future Perspectives.",
+      "authors": [
+        "Kongsil P",
+        "Ceballos H",
+        "Siriwan W",
+        "Vuttipongchaikij S",
+        "Kittipadakul P",
+        "Phumichai C",
+        "Wannarat W",
+        "Kositratana W",
+        "Vichukit V",
+        "Sarobol E",
+        "Rojanaridpiched C"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11280297/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11280297/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848258"
+    },
+    {
+      "id": "3d58827efa2b",
+      "source": "PubMed Central",
+      "title": "Computational models for improving surveillance for the early detection of direct introduction of cassava brown streak disease in Nigeria.",
+      "authors": [
+        "Ferris AC",
+        "Stutt ROJH",
+        "Godding DS",
+        "Mohammed IU",
+        "Nkere CK",
+        "Eni AO",
+        "Pita JS",
+        "Gilligan CA"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11338456/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11338456/",
+      "doi": "",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:19:56.848372"
+    },
+    {
+      "id": "adea602acc39",
+      "source": "CORE.ac.uk",
+      "title": "Variation among cassava (Manihot esculenta Crantz) genotypes for storage root yield, yield components and response to cassava mosaic disease at the advanced breeding stage",
+      "authors": [
+        "Mahamane, Abdoul-Razak O.",
+        "Mbanjo, Edwige G. N.",
+        "Olasanmi, Bunmi",
+        "Oluwadamilola, Udemba I."
+      ],
+      "year": "2024",
+      "abstract": "Cassava is a crucial starchy root crop cultivated worldwide in tropical and subtropical areas. Efforts have been made to improve its desirable characteristics to increase food and nutritional quality. However, the adoption of new cassava varieties can be influenced by their yield performance, which can be affected by cassava mosaic disease (CMD). The present study evaluated selected cassava genotypes' performance across two years at the advanced breeding stage. Using a randomized complete block design with two replications, 16 genotypes, a yellow root variety (TMS07/0593) and a white root (TMS30572) as checks were evaluated for yield, yield-related traits and response to CMD. There were highly significant (P &lt; 0.001) variations among the cassava genotypes for yield-related traits, but no genetic variation was reported for fresh and dry root yields. The effect of season and genotypes × season interaction on all traits was significant only for harvest index and percentage of survival plants, respectively. Only genotype UIC-17-2428 and the two national check varieties (TMS07/0593 and TMS30572) did not resist CMD completely. At harvest, genotype UIC-17-2031 had the highest fresh root yield (39.0 t/ha), dry root yield (10.5 t/ha), and harvest index (0.63). Genotype UIC-17-58 had the highest dry matter content (37.2%) at harvesting, followed by UIC-17-46 (36.4%) while genotype UIC-17-583 had the lowest value (22.8%). The genotypes evaluated have promising premium agronomic traits. To assess their stability, genotypes with outstanding dry root yield must be evaluated across multiple environments.",
+      "pdf_url": "https://core.ac.uk/download/619814321.pdf",
+      "page_url": "https://core.ac.uk/works/159091368",
+      "doi": "10.31018/jans.v16i2.5500",
+      "query": "cassava mosaic disease Nigeria",
+      "scraped_at": "2026-05-19T18:20:02.164231"
+    },
+    {
+      "id": "18fed40923f5",
+      "source": "PubMed Central",
+      "title": "An Alarming Eastward Front of Cassava Mosaic Disease in Development in West Africa.",
+      "authors": [
+        "Combala M",
+        "Pita JS",
+        "Gbonamou M",
+        "Samura AE",
+        "Amoakon WJ",
+        "Kouakou BSM",
+        "Onile-Ere O",
+        "Sawadogo S",
+        "Eboulem GR",
+        "Otron DH",
+        "Seka JSS",
+        "Eni A",
+        "Ndougonna C",
+        "Tiendrébéogo F"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11598864/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11598864/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947517"
+    },
+    {
+      "id": "ce43026d47d3",
+      "source": "PubMed Central",
+      "title": "Occurrence and Distribution of Major Cassava Pests and Diseases in Cultivated Cassava Varieties in Western Kenya.",
+      "authors": [
+        "Wosula EN",
+        "Shirima RR",
+        "Amour M",
+        "Woyengo VW",
+        "Otunga BM",
+        "Legg JP"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437512/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11437512/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947590"
+    },
+    {
+      "id": "b9eb59314214",
+      "source": "PubMed Central",
+      "title": "Genome-wide association study of cassava brown streak disease resistance in cassava germplasm conserved in South America.",
+      "authors": [
+        "Ospina JA",
+        "Lopez-Alvarez D",
+        "Gimode W",
+        "Wenzl P",
+        "Carvajal-Yepes M"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11452518/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11452518/",
+      "doi": "",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:05.947612"
+    },
+    {
+      "id": "2d81547dc2c8",
+      "source": "Semantic Scholar",
+      "title": "Breeding strategies for mitigating cassava brown streak disease in Africa",
+      "authors": [
+        "J. Bizimana",
+        "Yvan Ngapout",
+        "Chantal Nyirakanani",
+        "Sara Shakir",
+        "Edouard Kanju",
+        "James P. Legg",
+        "Placide Rukundo",
+        "H. Shimelis",
+        "A. Nduwumuremyi",
+        "Hervé Vanderschuren"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://doi.org/10.48130/tp-0024-0006",
+      "page_url": "https://www.semanticscholar.org/paper/66b4d5b2cfbf80b736bf429d874b8a33dc77b523",
+      "doi": "10.48130/tp-0024-0006",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:08.479643"
+    },
+    {
+      "id": "f1fcdfdbbbd3",
+      "source": "CORE.ac.uk",
+      "title": "Managing whitefly development to control cassava brown streak virus coinfections",
+      "authors": [
+        "Hui, Cang",
+        "Landi, Pietro",
+        "Richardson, David M",
+        "Sikazwe, Geofrey",
+        "Yocgo, Rosita E E"
+      ],
+      "year": "2024",
+      "abstract": "The original publication is available at: https://www.sciencedirect.com/Mixed infections of Cassava brown streak virus (CBSV) and its Ugandan variant (UCBSV) in cassava hosts are increasingly threatening food security in East and Central Africa. The possibility of these viruses spreading to cassava producing countries in West Africa is of great concern. Most epidemiological models developed to address this challenge do not include the possibility of coinfection and whitefly lifecycle in managing these viruses. The question is: how does the inclusion of whitefly lifecycle and temperature variability influence disease outbreak and spread? We develop a host-vector-virus coinfection model that incorporates the whitefly life cycle and temperature variability as drivers of an epidemic. Using a combination of analytical and numerical simulations, we identify the key factors that drive disease outbreaks in cassava plantations. We also demonstrate that management of the whitefly's immature development stage can reduce disease prevalence and crop losses associated with these outbreaks. These results suggest that biological control agents using natural enemies should be given higher priority than the use of insecticides in management strategies.https://www.sciencedirect.com/science/article/pii/S0304380024001418Publisher’s versio",
+      "pdf_url": "https://core.ac.uk/download/672538533.pdf",
+      "page_url": "https://core.ac.uk/works/303216077",
+      "doi": "10.1016/j.ecolmodel.2024.110753.",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.025940"
+    },
+    {
+      "id": "bc79dc3cdd43",
+      "source": "CORE.ac.uk",
+      "title": "Cassava Brown Streak Disease Prevalence in Smallholder Cassava Cropping Systems in Northern Uganda: The Case of Acholi Sub-region",
+      "authors": [
+        "Kumakech, Alfred",
+        "Tekkara, Allan",
+        "Turyagyenda, Laban F."
+      ],
+      "year": "2024",
+      "abstract": "Cassava brown streak disease (CBSD) is a devastating disease of cassava in Uganda.&nbsp; Limited information exists on the incidence and severity of CBSD in Northern Uganda. The prevalence of CBSD in the eight (8) districts in the Acholi sub-region is also unknown.&nbsp; Therefore, the current study intended to: a) determine the prevalence and severity of CBSD in the Acholi sub-region, and b) identify the drivers of CBSD epidemics in smallholder cassava cropping systems in Acholi. An assessment of 120 cassava fields was conducted in the 2018b season. CBSD field incidence was highest in Nwoya District (51.3%) and lowest in Kitgum (6.4%), with severity ranging from 2.1 to 3.4 in the sub-region. CBSD prevalence was also highest in Nwoya (76.2%) and lowest in Kitgum and Pader Districts (30.8%). The use of CBSD-susceptible varieties (TME 14, TME 204, and NASE 12) was identified as the main driver of the epidemic. The result of the current study highlights the need for a wide-scale CBSD awareness creation and community-based cassava seed multiplication and distribution system in the Acholi sub-region to promote the up-take of CBSD-tolerant cassava varietie",
+      "pdf_url": "https://core.ac.uk/download/657993668.pdf",
+      "page_url": "https://core.ac.uk/works/290958873",
+      "doi": "10.37284/eajab.7.1.1869",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.026192"
+    },
+    {
+      "id": "eabc06d38284",
+      "source": "CORE.ac.uk",
+      "title": "Impact of viral diseases and whiteflies on the yield and quality of cassava",
+      "authors": [
+        "Kimata, Bernadetta",
+        "Maruthi, Midatharahally Narasegowda",
+        "Masinde, Emily A.",
+        "Masisila, Festo F.",
+        "Matondo, Dwasi",
+        "Menya, Rahim O.",
+        "Mkamilo, Geoffrey"
+      ],
+      "year": "2024",
+      "abstract": "Here we investigated the effect of the insect pest whitefly (Bemisia tabaci), cassava mosaic disease (CMD) and cassava brown streak disease (CBSD) on cassava root yield and quality in two cropping seasons 2014–2015 and 2015–2016 on ten cassava varieties in Tanzania. ANOVA (sum of squares or SS) revealed that the time of planting (42.7%) and cassava variety (29.5%) had the largest effect on whitefly population. Not surprisingly, cassava varieties also had the highest effect (SS 39.8 to 70.4%) on both diseases and yield. An increase in whitefly population led to higher disease incidences and severity in 2015–2016 compared to 2014–2015. Some CBSD-resistant and tolerant cassava varieties like Namikonga and Kiroba, respectively, harboured high whitefly populations. The CMD, CBSD and whitefly-susceptible variety, Mreteta, showed highest yield losses of up to 60%, while the resistant variety NDL 2005/1471 had approximately 1% loss. Deployment of varieties resistant to both diseases and whitefly is thus necessary to safeguard cassava production and food security of vulnerable communities in the affected African countries",
+      "pdf_url": "https://core.ac.uk/download/603232009.pdf",
+      "page_url": "https://core.ac.uk/works/154436476",
+      "doi": "10.1007/s41348-024-00903-3",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.026260"
+    },
+    {
+      "id": "7c9488f03f46",
+      "source": "CORE.ac.uk",
+      "title": "A random forest-based analysis of cassava mosaic disease-related factors affecting the on-farm livelihoods of cassava farmers",
+      "authors": [
+        "Claudette, Dickmi Vaillam",
+        "Roger, Tchouamo Isaac"
+      ],
+      "year": "2024",
+      "abstract": "This study aimed to identify key CMD-related factors affecting Cameroon cassava farmers’ incomes originating from both the sale of cassava cuttings (V215) and the sale of cassava roots (V216). To achieve this, nine CMD-related variables were used to independently train two Random Forest models. These models were later employed for regression-based prediction of both financial targets V215 and V216. The Random Forest (RF)-based mean absolute percentage error for targets V215 and V216 were 0.19 and 1.25 respectively. The RF-based mean Gaussian deviance for targets V215 and V216 were 0.07 and 0.51 respectively. Based on RF feature importance scores (RFFI), the top 3 factors affecting income originating from the sale of cassava cuttings were found to be: late appearance of symptoms as a difficulty associated with regular field monitoring (RFFI of 0.2594), removal of infected plants as a method of controlling frequent occurrence of viral diseases in respondents’ cassava fields (RFFI of 0.1633) and lack of healthy planting material due to frequent occurrence of viral diseases in respondents’ cassava fields (RFFI of 0.1495). Also, the top 3 factors affecting income originating from the sale of cassava roots were found to be: the replacement of infected plants with healthy cuttings as a method of controlling the frequent occurrence of viral diseases in respondents’ cassava fields (RFFI of 0.1974), decrease in yield due to frequent occurrence of viral diseases in respondents’ cassava fields (RFFI of 0.1530) and poor plant growth due to frequent occurrence of viral diseases in respondents’ cassava fields (RFFI of 0.1388)",
+      "pdf_url": "https://core.ac.uk/download/617710865.pdf",
+      "page_url": "https://core.ac.uk/works/160925736",
+      "doi": "10.21839/jaar.2024.v9.8993",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.026353"
+    },
+    {
+      "id": "c5809e288876",
+      "source": "CORE.ac.uk",
+      "title": "On-farm evaluation of cassava clones using the triadic comparison of technology options approach",
+      "authors": [
+        "Angudubo, Stephen",
+        "Bayiyana, Irene",
+        "Brown, David",
+        "de Sousa, Kaue",
+        "Esuma, Williams",
+        "Etten van, Jacob",
+        "Iragaba, Paula",
+        "Kanaabi, Michael",
+        "Kawuki, Robert Sezi",
+        "Muhumuza, Nicholas",
+        "Nanyonjo, Ann Ritah",
+        "Nuwamanya, Ephraim",
+        "Ozimati, Alfred",
+        "Tufan, Hale Ann",
+        "Wembabazi, Enoch"
+      ],
+      "year": "2024",
+      "abstract": "The triadic comparison of technology options (tricot) approach to participatory varietal selection has been demonstrated to scale out the on-farm testing of elite candidate crop varieties. In this study, we evaluated elite clones of cassava (Manihot esculenta Crantz) using the tricot approach. We sought to (1) synthesize on-farm trial data from two cycles evaluating different sets of elite cassava clones; (2) assess the agronomic performance of elite cassava clones considering sociodemographic and climatic factors; and (3) assess the performance of elite cassava clones for both agronomic and food quality traits. The study involved 10 districts in Uganda, two cycles/seasons of evaluation, 20 elite cassava clones, one check variety, and 294 men and 320 women farmers. Our results indicate that the agronomic performance of elite cassava clones was influenced more by geographic than sociodemographic factors. Our analysis identified the number of days with rainfall higher than 20 mm as the most influencing climatic factor over agronomic performance. Further, the study identified superior elite cassava clones UG110164, UGC14170, and UG120193 as promising candidate varieties for release, targeting food products. Overall, our study emphasizes the important contribution of end-users to crop improvement and provides insights into use of tricot on-farm testing methodology to evaluate elite cassava clones during cassava variety development in Uganda, which can be used to support decision making for variety release.publishedVersio",
+      "pdf_url": "https://core.ac.uk/download/647831670.pdf",
+      "page_url": "https://core.ac.uk/works/300644543",
+      "doi": "10.1002/csc2.21293",
+      "query": "cassava brown streak disease West Africa",
+      "scraped_at": "2026-05-19T18:20:11.026621"
+    },
+    {
+      "id": "dbda62699111",
+      "source": "PubMed Central",
+      "title": "Phenotypic Variability in Resistance to Anthracnose, White, Brown, and Blight Leaf Spot in Cassava Germplasm.",
+      "authors": [
+        "Nascimento JHB",
+        "Andrade LRB",
+        "Oliveira SAS",
+        "Oliveira EJ"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11085178/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11085178/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.991923"
+    },
+    {
+      "id": "3b81bf3dd68e",
+      "source": "PubMed Central",
+      "title": "Diversity, Prevalence and Virulence of Colletotrichum Species Causing Anthracnose on Cassava Leaves in the Northern Region of Brazil.",
+      "authors": [
+        "Machado SCS",
+        "Veloso JS",
+        "Câmara MPS",
+        "Vieira WAS",
+        "Jumbo LOV",
+        "Aguiar RWS",
+        "Cangussu ASR",
+        "Giongo MV",
+        "Moraes CB",
+        "Campos FS",
+        "Araújo SHC",
+        "Oliveira EE",
+        "Santos GRD"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11205099/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11205099/",
+      "doi": "",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:14.992000"
+    },
+    {
+      "id": "1790d3ad3856",
+      "source": "CORE.ac.uk",
+      "title": "Social Economic Factors Driving Cassava Adoption in Teso South, Busia County, Kenya",
+      "authors": [
+        "Kinyua, Miriam",
+        "Maina, Faith",
+        "Obong’o, Ochieng’ Erick",
+        "Saina, Ernest"
+      ],
+      "year": "2024",
+      "abstract": "Cassava's significance as a food crop is underscored by its ability to thrive in poor soils, withstand drought, and tolerate marginal conditions where other crops might fail. Despite its recognized importance and the introduction of improved cultivars, cassava output in Busia County remains poor, even though it is Africa's most frequently planted staple crop. This study analysed the factors influencing adoption of improved cassava cultivars among 167 smallholder farmers in Busia County, Kenya. The objective was to determine the social and economic factors influencing the adoption of improved cassava cultivars among smallholder farmers in Teso South, Busia County. Data was collected from the sampled farmers using a multistage sampling procedure in six wards. A Binary Logit model was used to investigate the effect of the selected social and economic, factors on the adoption of improved cassava cultivars. The results revealed that the average farm size in Teso South is 2 acres (48.2%), while that set aside for cassava cultivation by households is 0.25 acres (66.4%). Gender, age, marital status and education level did not influence the farm size nor the size set aside for cassava cultivation (p&gt;0.5). Majority 127(76.0%) of the respondents indicated that they had not adopted improved cassava cultivars on their farms (χ2 = 27.04, d.f.=1, p&lt;0.0001). From the study, it was denoted that economic factors such as financial resources, land size and market accessibility positively and significantly influenced the adoption of improved cassava cultivars among smallholder farmers in Teso South, Busia County (β=0.784, t=5.760, p&lt;0.001). Social factors such as age, gender, education and household did not influence the adoption of improved cassava cultivars among smallholder farmers in Teso South, Busia County (β=0.011, t=-0.92, p=0.926). The fitting of the model was significant (F 0.05 (3, 163) =29.303, p&lt; 0.001). It is crucial to develop strategies that make improved cassava cultivars more financially accessible to farmers. Providing detailed cost-benefit analyses and demonstrating the long-term economic advantages of adopting these cultivars can help farmers make informed decisions. Additionally, to achieve effective adoption in a rural setting, the roles of extension agents, along with a solid understanding of adoption theories, constraints to adoption, and the determinants of adoption, should be integrated into the social system of smallholder farmers through improved institutional support",
+      "pdf_url": "https://core.ac.uk/download/657993714.pdf",
+      "page_url": "https://core.ac.uk/works/290958820",
+      "doi": "10.37284/eajab.7.1.2147",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:17.620143"
+    },
+    {
+      "id": "7699186c326d",
+      "source": "CORE.ac.uk",
+      "title": "Tropical roots, tubers and bananas: New breeding tools and methods to meet consumer preferences [Editorial]",
+      "authors": [
+        "Ceballos, Hernan",
+        "Dufour, Dominique",
+        "Hamaker, Bruce R.",
+        "Hershey, Clair",
+        "Lorenzen, Jim"
+      ],
+      "year": "2024",
+      "abstract": "Source Agritrop Cirad (https://agritrop.cirad.fr/608970/)International audienc",
+      "pdf_url": "https://core.ac.uk/download/646110619.pdf",
+      "page_url": "https://core.ac.uk/works/289867238",
+      "doi": "10.1002/jsfa.13064",
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:17.620174"
+    },
+    {
+      "id": "f8d82c4601ab",
+      "source": "CORE.ac.uk",
+      "title": "Sustainability of African Farming Systems with Particular Reference to Soil Fertility, Multiple Cropping Systems and Weed Ingress in Smallholder Systems in Humid Tropical Africa",
+      "authors": [
+        "Okigbo, Bede N",
+        "Sabiti, Elly N"
+      ],
+      "year": "2024",
+      "abstract": "Africa continues to face a food and agricultural crisis, the effects of which are sometimes exacerbated by drought and civil strife. The food crisis is the result of the inability of African countries in the humid tropical areas and other zones to produce enough food to satisfy escalating demand, owing largely to rapid population growth and pressures of modernisation. Furthermore, the inability of these countries to earn adequate incomes and the lack of food security, especially in some countries suffering from drought, civil strife or war, has resulted in increasing reliance on food aid to fulfil their food import requirements. Causes of the African food crisis are multifaceted, in that they .are agricultural, demographic, environmental, economic and political. In general, food aid and commercial imports by countries, some of which are the poorest in the world, are only palliatives and short-term measures. The permanent solutions can be found in painstakingly evaluating the nature, performance, policies and constraints to increasing agricultural productivity, rectifying deficiencies and launching effective agricultural and related development programmes to produce enough food and raise incomes so as to import what cannot be produced locally. The antiquity, evolution, characteristics and resource management strategies of the largely slash and burn agriculture of humid tropical Africa are reviewed. Changes that have taken place in traditional agriculture, including the reinforcement of its commodity base by the introduction of Asian and American crops and progress made in research and extension, are noted. Constraints to increased production that are physico-chemical, biological, technological and socioeconomic are identified. The traditional agricultural systems were ecologically sound and economically viable, but they have increasingly become outmoded and unsustainable under high population densities",
+      "pdf_url": "https://core.ac.uk/download/619714126.pdf",
+      "page_url": "https://core.ac.uk/works/161601070",
+      "doi": null,
+      "query": "cassava bacterial blight Nigeria",
+      "scraped_at": "2026-05-19T18:20:17.620459"
+    },
+    {
+      "id": "0c6821144641",
+      "source": "PubMed Central",
+      "title": "Molecular Diversity and Distribution of Whiteflies (Bemisia tabaci) in Cassava Fields Across South West and North Central, Nigeria.",
+      "authors": [
+        "Efekemo OP",
+        "Onile-Ere OA",
+        "Abegunde IO",
+        "Otitolaye FT",
+        "Pita JS",
+        "Alicai T",
+        "Eni AO"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594662/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11594662/",
+      "doi": "",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:21.514466"
+    },
+    {
+      "id": "3a8ba77cd508",
+      "source": "PubMed Central",
+      "title": "Genetic Diversity of Whiteflies Colonizing Crops and Their Associated Endosymbionts in Three Agroecological Zones of Cameroon.",
+      "authors": [
+        "Kepngop LRK",
+        "Wosula EN",
+        "Amour M",
+        "Ghomsi PGT",
+        "Wakam LN",
+        "Kansci G",
+        "Legg JP"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11432237/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11432237/",
+      "doi": "",
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:21.514551"
+    },
+    {
+      "id": "e60fb14b78f1",
+      "source": "CORE.ac.uk",
+      "title": "Can genome comparison provide insights into how different plant pests succeed with divergent lifestyles?",
+      "authors": [
+        "FERRATINI, CAMILLA"
+      ],
+      "year": "2024",
+      "abstract": "openGenome comparison can reveal critical insights into the divergent success strategies of plant pests. This dissertation focuses on whiteflies (Bemisia tabaci), a significant pest complex causing substantial crop losses. By comparative genomic and proteomic analyses, it is possible to identify genetic traits and mechanisms that enable whitefly’s survival and adaptability to various phytochemicals produced by host plants. Understanding plant-pest interactions can inform pest management strategies and support agricultural sustainability. This dissertation aims to enhance crop resilience through targeted approaches, including RNA interference and transgenic methods, to mitigate the impact of whiteflies and other herbivorous insects.Genome comparison can reveal critical insights into the divergent success strategies of plant pests. This dissertation focuses on whiteflies (Bemisia tabaci), a significant pest complex causing substantial crop losses. By comparative genomic and proteomic analyses, it is possible to identify genetic traits and mechanisms that enable whitefly’s survival and adaptability to various phytochemicals produced by host plants. Understanding plant-pest interactions can inform pest management strategies and support agricultural sustainability. This dissertation aims to enhance crop resilience through targeted approaches, including RNA interference and transgenic methods, to mitigate the impact of whiteflies and other herbivorous insects",
+      "pdf_url": "https://core.ac.uk/download/620849770.pdf",
+      "page_url": "https://core.ac.uk/works/168960698",
+      "doi": null,
+      "query": "cassava whitefly Nigeria",
+      "scraped_at": "2026-05-19T18:20:23.959223"
+    },
+    {
+      "id": "1e483e50860a",
+      "source": "PubMed Central",
+      "title": "Validating a cassava production spatial disaggregation model in sub-Saharan Africa.",
+      "authors": [
+        "Hassall KL",
+        "Alonso Chávez V",
+        "Sint H",
+        "Helps JC",
+        "Abidrabo P",
+        "Okao-Okuja G",
+        "Eboulem RG",
+        "Amoakon WJ",
+        "Otron DH",
+        "Szyniszewska AM"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11537372/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11537372/",
+      "doi": "",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:27.812845"
+    },
+    {
+      "id": "d4dd3083239c",
+      "source": "PubMed Central",
+      "title": "Analysis of the Distribution Pattern of Phenacoccus manihoti in China under Climate Change Based on the Biomod2 Model.",
+      "authors": [
+        "Huang Y",
+        "Li T",
+        "Chen W",
+        "Zhang Y",
+        "Xu Y",
+        "Guo T",
+        "Wang S",
+        "Liu J",
+        "Qin Y"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11274023/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11274023/",
+      "doi": "",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:27.812910"
+    },
+    {
+      "id": "b89758fb2c64",
+      "source": "CORE.ac.uk",
+      "title": "Cultivating Household Food Security through Resource – Use Efficiency among Cash Crop Farmers: Evidence from Tobacco Producers in Uganda",
+      "authors": [
+        "Jjengo, Accram",
+        "Midamba, Dick Chune",
+        "Ouko, Kevin Okoth",
+        "Ouya, Fredrick Ochieng"
+      ],
+      "year": "2024",
+      "abstract": "Poverty, food insecurity and malnutrition cases have been reported among farmers who prioritize cash crops such as tobacco. This is as a result of inefficient allocation of farm resources to tobacco production, with little or no allocation to staple food crops. To increase food production among such farmers, researchers have recommended optimum allocation of farm resources between tobacco and staple food crops. This study therefore aimed at determining the resource use efficiency for tobacco – food crop production, the optimal farm plans and the factors affecting resource use efficiency for food crops production. Data Envelopment Analysis was used to assess the level of resource use efficiency and the optimal farm plans while Tobit model was used to determine the factors affecting resource use efficiency for the optimal farm plans. The results from data drawn from 200 tobacco farmers in Western Uganda depicted that farmers were 61% efficient in their resource allocation to tobacco and food crops. Results for the optimal allocation plans suggested that farmers should optimally allocate their resources to tobacco and food crops in order to achieve household food requirements. Household size, pesticides use, farm income and support from the tobacco contract companies had a positive association with resource use efficiency for food crop production while input prices, land size and gender had a negative relationship with resource use efficiency. In conclusion, farmers are inefficient in allocating their farm resources between tobacco and other food crops which has far-reaching implications for availability of household foods. The study therefore recommends that the governments of SSA should increase the training and extension services on the adoption of optimum resources for cash – food crop production as well as supporting the farmers through inputs subsidies so as to increase household food production",
+      "pdf_url": "https://core.ac.uk/download/667813821.pdf",
+      "page_url": "https://core.ac.uk/works/299095791",
+      "doi": "10.9734/ajaees/2024/v42i32384",
+      "query": "cassava mealybug Sub-Saharan Africa",
+      "scraped_at": "2026-05-19T18:20:30.370199"
+    },
+    {
+      "id": "734631f7b7b6",
+      "source": "PubMed Central",
+      "title": "Soil degradation and herbicide pollution by repeated cassava monoculture within Thailand's conservation region.",
+      "authors": [
+        "Popradit A",
+        "Nakhokwik Y",
+        "Robischon M",
+        "Saiki ST",
+        "Yoshimura J",
+        "Wanasiri A",
+        "Ishida A"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11302848/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11302848/",
+      "doi": "",
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:34.178222"
+    },
+    {
+      "id": "91b20faaddce",
+      "source": "CORE.ac.uk",
+      "title": "Optimum Production Plan for Cassava-Based-Crop Farmers in Nigeria: Evidence from Ebonyi State, Nigeria",
+      "authors": [
+        "Onu, C. I.",
+        "Onu, D. O."
+      ],
+      "year": "2024",
+      "abstract": "The study developed an optimal arable crop combination plans that would maximize the net returns of the cassava based smallholder farmers in Ebonyi. State, Nigeria. Multi-stage sampling procedure was used to select 80 smallholder cassava-based farmers. Well-structured questionnaire was used to obtain information from eighty (80) stratified randomly selected cassava based crop farmers in rural communities of Ebonyi State. Descriptive statistics, farm budgeting technique and linear programming model were used to analyze the data obtained. The LP result showed that 0.51ha of maize/cowpea, 0.52ha of Cassava and Maize (Ca/Ym,) 0.54ha of Cassava, Maize and Melon (Ca/Mz/Me), 0.66ha of Cassava, Maize and Yam (Ca/Mz/Ym), 0.58ha of Cassava, Maize and Groundnut (Ca/Mz/Gn) and 00.43ha of Cassava, Maize, Yam and Okro (Ca/Mz/Ym/Ok) were prescribed as solutions to maximize net returns in the optimal plan. The optimal net return was N351,185.92 which is 18.18% higher than the existing plan. Cassava, Maize, Yam and Pumpkin (Ca/Mz/Ym/Pu), enterprise had the highest marginal opportunity cost while Cassava and Maize (Ca/Mz) had the least. However, Capital and labour constituted the limiting resources in the optimal plan. It was concluded that the smallholder cassava-based farmers have the potential to maximize net returns as resources were not optimally allocated in the existing plan for cassava based crop activities. Farmers should therefore adopt the optimum farm plans as prescribed in the LP solution",
+      "pdf_url": "https://core.ac.uk/download/653779034.pdf",
+      "page_url": "https://core.ac.uk/works/297021725",
+      "doi": null,
+      "query": "cassava farming Nigeria",
+      "scraped_at": "2026-05-19T18:20:36.601752"
+    },
+    {
+      "id": "69b1af658c39",
+      "source": "PubMed Central",
+      "title": "Development and Pilot Study of myfood24 West Africa-An Online Tool for Dietary Assessment in Nigeria.",
+      "authors": [
+        "Uzokwe CA",
+        "Nkwoala CC",
+        "Ebenso BE",
+        "Beer S",
+        "Williams G",
+        "Iheme GO",
+        "Opara CG",
+        "Sanusi RA",
+        "Ene-Obong HN",
+        "Cade JE"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11509910/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11509910/",
+      "doi": "",
+      "query": "cassava variety Nigeria West Africa",
+      "scraped_at": "2026-05-19T18:20:40.503619"
+    },
+    {
+      "id": "2eec3bf9beca",
+      "source": "CORE.ac.uk",
+      "title": "Training and support mission on Hyperspectral Imaging (HSI) at CIAT, Colombia. Mission 1: training on HSI - from 08/11/2023 to 08/12/2023 Cali, Colombia. Mission 2: support on HSI - from 05/05/2024 to 01/06/2024 Cali, Colombia",
+      "authors": [
+        "Meghar, Karima"
+      ],
+      "year": "2024",
+      "abstract": "In March 2022, an initial mission to CIAT (Cali, Colombia) allowed the collection of hyperspectral images (HSI) from 31 cassava genotypes. The results of these experiments enabled the development of an initial calibration to predict the distribution of dry matter at the scale of a cassava root slice, highlighting significant variations between genotypes. Thanks to this success, CIAT decided to invest in a hyperspectral camera in 2023 and requires training in HSI methods for its post-harvest cassava quality team. The objective of the mission of November 2023 is therefore to provide such training, within the framework of strengthening geo-partnership skills. After this training mission, the second mission to CIAT of May 2024 aimed to support the post-harvest cassava quality laboratory team in characterizing the cooking quality of 133 cassava varieties using HSI. This mission provided an opportunity to verify the practical application of the knowledge and skills acquired by the team during the previous mission",
+      "pdf_url": "https://core.ac.uk/download/646111603.pdf",
+      "page_url": "https://core.ac.uk/works/289867968",
+      "doi": "10.18167/agritrop/00784",
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.989933"
+    },
+    {
+      "id": "15b8e2ece165",
+      "source": "CORE.ac.uk",
+      "title": "Information and Post-Harvest Food Safety Handling Practices among Pumpkin Farmers in Ikwo Local Government Area of Ebonyi State, Nigeria",
+      "authors": [
+        "Agou, G. D.",
+        "Agwu, O. O.",
+        "Inyang, P.",
+        "Umeh, N. E."
+      ],
+      "year": "2024",
+      "abstract": "The study assessed information and post-harvest food safety handling practices among pumpkin farmers in Ikwo Local Government Area, Ebonyi State. The specific objectives of the study were to: assess post-harvest food safety handling practices, identify the sources of information on post-harvest food safety handling practice and identify the constraints faced by small-holder pumpkin farmers in post-harvest food safety handling practices. Multi-stage sampling procedure was employed for the selection of the respondents while a well-structured questionnaire was used to collect data. Frequency, percentage, mean and factor analysis were used for data analysis with the help of SPSS. The study found that 59.7% of pumpkin farmers were females, the mean age was approximately 47 years, 41.7% obtained primary education, 59.9% were members of social organizations. Furthermore, the study found that 68.75% of the post-harvest food safety handling practices of the respondents were incorrect. Fellow farmers, television and friends/neighbours were among credible sources of information used by the respondents. Volume/income/sensitization, weak institution/prices/ health officers/knowledge were among constraints hindering post-harvest food safety handling. Relevant authorities should ensure that pumpkin farmers have access to training and adequate supports on post-harvest food safety handling practices to prevent contamination of pumpkin products that will promote public health",
+      "pdf_url": "https://core.ac.uk/download/653779115.pdf",
+      "page_url": "https://core.ac.uk/works/297021576",
+      "doi": null,
+      "query": "cassava post harvest Nigeria",
+      "scraped_at": "2026-05-19T18:20:48.990335"
+    },
+    {
+      "id": "b873d52cf942",
+      "source": "PubMed Central",
+      "title": "Genotype by environment interaction effect and fresh root yield stability of cassava genotypes under contrasting nitrogen regimes.",
+      "authors": [
+        "Mbe JO",
+        "Dzidzienyo D",
+        "Abah SP",
+        "Njoku DN",
+        "Aghogho CI",
+        "Onyeka J",
+        "Tongoona P",
+        "Egesi C"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11377699/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11377699/",
+      "doi": "",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:52.564418"
+    },
+    {
+      "id": "afddd8458eeb",
+      "source": "PubMed Central",
+      "title": "Exploring the West African forest island phenomenon: scientific insights gained, successes achieved and capacities strengthened.",
+      "authors": [
+        "Logah V",
+        "Azeez JO",
+        "Compaore H",
+        "Mesele SA",
+        "Ocansey CM",
+        "Bougma AB",
+        "Tetteh EN",
+        "Veenendaal E",
+        "Lloyd J"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11331262/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11331262/",
+      "doi": "",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:52.564466"
+    },
+    {
+      "id": "d4c36372d74f",
+      "source": "CORE.ac.uk",
+      "title": "Management of soil health for climate resilience in West Africa",
+      "authors": [
+        "Olakanye, Jeremiah"
+      ],
+      "year": "2024",
+      "abstract": "Soil health is not just a component but an important feature of sustainable agriculture. The worrying threat of climate change can significantly alter soil's biological, physical, and chemical properties. The primary objective of this thesis is to search through West Africa's demographics and the issues caused by climate change on agricultural soil. It also seeks to understand and promote various agronomic approaches, such as climate-smart agriculture, conservative agriculture, regenerative agriculture, and agroforestry, that can manage soil health without compromising the environment. This study aims to identify the problems farmers are facing due to climate change and highlight the sustainable soil management methods they are employing to enhance soil resilience through some quantitative field research, and interviews with 32 farmers in the southwestern part of Nigeria. By drawing on qualitative scientific journals and past research, including articles, the thesis will introduce solutions and guidance on sustainable soil health management practices. These sustainable agronomic approaches have the potential to strengthen soil texture and structure, enhance water retention, and improve long-term agricultural sustainability in Africa because of changing climates with the possibility of hope. Keywords: Climate change, Conservative agriculture, Drought, Erosion, Soil health, West African Countries, Sustainable agricultural practice",
+      "pdf_url": "https://core.ac.uk/download/638724317.pdf",
+      "page_url": "https://core.ac.uk/works/169914518",
+      "doi": null,
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.742249"
+    },
+    {
+      "id": "c90db7f9dd3d",
+      "source": "CORE.ac.uk",
+      "title": "Solar irrigation potential in Sub-Saharan Africa: a crop-specific techno-economic analysis",
+      "authors": [
+        "Falchetta, G.",
+        "Maqelepo, L.",
+        "Wamalwa, F.",
+        "Williams, N."
+      ],
+      "year": "2024",
+      "abstract": "In this study, we introduce an integrated modeling framework that combines a hydrologic model, a biophysical crop model, and a techno-economic model to assess solar irrigation potential in Sub-Saharan Africa (SSA) based on seven commonly grown food crops-maize, wheat, sorghum, potato, cassava, tomato, and onion. The study involves determining the irrigation requirements, location-specific capital investment costs, crop-specific profitability, and the cropland area under various cost scenarios (low and high) and soil fertility (low, moderate, near-optimal, and optimal) scenarios. Our research reveals considerable potential for solar irrigation, with profitability and viable cropland areas that vary according to crop type, irrigation system cost scenarios, and soil fertility levels. Our assessment shows that approximately 9.34 million ha of SSA's current rainfed cropland are hydrologically and economically feasible for solar irrigation. Specifically, maize and onion display the lowest and highest viability, spanning 1–4 million ha and 29–33 million ha, respectively, under optimal soil fertility conditions. In terms of profitability, maize and onion rank as the least and most economically viable crops for solar irrigation, yielding average annual returns of $50-$125/ha and $933-$1450/ha, respectively, under optimal soil fertility conditions. The lower and upper bounds of profitability and cropland range correspond to high-cost and low-cost scenarios, respectively. Furthermore, our study reveals distinct regional differences in the economic feasibility of solar irrigation. Eastern Africa is more economically favorable for maize, sorghum, tomato, and cassava. Central Africa stands out for onion cultivation, whereas West and Southern Africa are more profitable for potato and wheat, respectively. To realize the irrigation benefits highlighted, an energy input of 940-2,168 kWh/ha/yr is necessary, varying by crop and geographic sub-region of the SSA sub-continent. Our model and its results highlights the importance of selecting the right crops, applying fertilizers at the appropriate rates, and considering regional factors to maximize the benefits of solar irrigation in SSA. These insights are crucial for strategic planning and investment in the region's agricultural sector",
+      "pdf_url": "https://core.ac.uk/download/618388241.pdf",
+      "page_url": "https://core.ac.uk/works/158176956",
+      "doi": "10.1088/2976-601x/ad5e82",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.743480"
+    },
+    {
+      "id": "72184c9d22b9",
+      "source": "CORE.ac.uk",
+      "title": "Growth of Betung Bamboo (Dendrocalamus asper) and Food Crop Production Under Agroforestry Bamboo Systems",
+      "authors": [
+        "Hani, Aditya",
+        "Murniati, Murniati",
+        "Suryanto, Priyono",
+        "Widiyatno"
+      ],
+      "year": "2024",
+      "abstract": "One of the main species in community forests is betung bamboo (Dendrocalamus asper). Optimizing land use under bamboo can be achieved by cultivating food crops. This research aimed to determine the growth of betung bamboo and the production of food crops. The experimental design used a split plot design with four cultivation patterns as the main plots: agroforestry bamboo pattern i.e. agroforestry bamboo + rice (P1), agroforestry bamboo + rice + cassava (P2), agroforestry bamboo + rice + taro (P3), and mixed food crops (rice + cassava + taro) (P4), while the subplots were rice varieties: rindang 2 (V1), protani (V2), and unsoed (V3). The observed parameters were bamboo growth, soil fertility, and food crop production. The results showed that seven-year-old betung bamboo had an average of 6.01 mature stems per clump, an average plant height of 7.23 m, and a stem diameter of 7.12 cm. The numbers of young stems and shoots per clump was 1.45 and 3.71. The highest betung bamboo growth was in the agroforestry pattern (length: 8,49 m, diameter: 7.17 cm, thickness: 1.95, total weight: 21.31 kg). The highest rice yield was observed in the P2V1 treatment (4.17 kg). The highest cassava tuber yield per plant was observed in P4 (2.12 kg). The taro tuber yield was relatively higher in the agroforestry pattern with a distance of &gt;1 m from the bamboo clump (0.52 kg plant-1). The land equivalent ratio (LER) and area time equivalent ratio (ATER) of bamboo and food crop agroforestry have a value above 1, so it is more efficient in land",
+      "pdf_url": "https://core.ac.uk/download/604544209.pdf",
+      "page_url": "https://core.ac.uk/works/158950633",
+      "doi": "10.7226/jtfm.30.1.155",
+      "query": "cassava soil fertility West Africa",
+      "scraped_at": "2026-05-19T18:20:56.743652"
+    },
+    {
+      "id": "eed2f707ade5",
+      "source": "PubMed Central",
+      "title": "Genetic engineering and genome editing technologies as catalyst for Africa's food security: the case of plant biotechnology in Nigeria.",
+      "authors": [
+        "Adegbaju MS",
+        "Ajose T",
+        "Adegbaju IE",
+        "Omosebi T",
+        "Ajenifujah-Solebo SO",
+        "Falana OY",
+        "Shittu OB",
+        "Adetunji CO",
+        "Akinbo O"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11263695/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11263695/",
+      "doi": "",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:00.457654"
+    },
+    {
+      "id": "48e1bd6e24a3",
+      "source": "PubMed Central",
+      "title": "High-Throughput Phenotyping for Agronomic Traits in Cassava Using Aerial Imaging.",
+      "authors": [
+        "Nascimento JHB",
+        "Cortes DFM",
+        "Andrade LRB",
+        "Gallis RBA",
+        "Barbosa RL",
+        "Oliveira EJ"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11723320/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11723320/",
+      "doi": "",
+      "query": "cassava anthracnose Nigeria",
+      "scraped_at": "2026-05-19T18:21:00.457714"
+    },
+    {
+      "id": "1952df2768ea",
+      "source": "PubMed Central",
+      "title": "Examining gendered cassava trait preferences through commercial seed business: a case study of IITA GoSeed and Umudike Seeds in Nigeria.",
+      "authors": [
+        "Owoade D",
+        "Olaosebikan O",
+        "Bello A",
+        "Kulakow P",
+        "Parkes E",
+        "Olajide R",
+        "Madu TU",
+        "Diebiru-Ojo EM",
+        "Okoye B",
+        "Esiobu NS",
+        "Onyeka J",
+        "Anyim CG",
+        "Bentley JW",
+        "Liani ML",
+        "Adeyeye O",
+        "Cole S",
+        "Teeken B"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12122505/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12122505/",
+      "doi": "",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:06.201023"
+    },
+    {
+      "id": "281c2dd8f9c1",
+      "source": "PubMed Central",
+      "title": "Determination of genomic regions associated with early storage root formation and bulking in cassava.",
+      "authors": [
+        "Abah SP",
+        "Mbe JO",
+        "Dzidzienyo DK",
+        "Njoku D",
+        "Onyeka J",
+        "Danquah EY",
+        "Offei SK",
+        "Kulakow P",
+        "Egesi CN"
+      ],
+      "year": "2024",
+      "abstract": "",
+      "pdf_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11233741/pdf/",
+      "page_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11233741/",
+      "doi": "",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:06.201049"
+    },
+    {
+      "id": "050ebed0a097",
+      "source": "CORE.ac.uk",
+      "title": "Rainfall-Groundwater Table Fluctuations Impact on Root Zone Soil Water Simulated in Upflow for Crop Production Planning in Obio Akpa Watershed, Nigeria",
+      "authors": [
+        "Kamai, Matthew",
+        "Nta, Samuel",
+        "Udom, Ikpe",
+        "Ugwuishiwu, Boniface",
+        "Usoh, Godwin"
+      ],
+      "year": "2024",
+      "abstract": "The non-predictability of rainfall-groundwater table relationships in the ungauged Obio Akpa watershed has rubbished remedial measures against seasonal crop losses. This study utilizes ten years (2011-2020) climate data obtained from the study area to predict the seasonal rainfall-groundwater table variations and simulate the effects on crop root zone using Upflow model. Twelve wells monitored monthly, characterized the seasonal behaviour of the Groundwater Table (GT). Gravimetric direct measurements of soil water contents were the inputs to UPFLOW model used to simulate the seasonal responses of GT to rainfall. Correlation-regression analysis was used to obtain a prediction equation of GT responses to rainfall. Results showed that in the month of April, the mean rainfall of 230mm induced GT rise of 1.35m (35%) from 3.85m in March to 2.50m in April. The effect on the soil water properties included a corresponding increase of 1.8 vol.% (10.7%) in field capacity at equilibrium with the water table in the preceding month. Mean soil water condition remained optimal at 15.9 vol.% with the GT at 1.5m below the root zone. In September and October when 1859mm and 2129mm of the mean annual rainfall was received, the water table increased by 72% and 74% respectively, and field capacity in equilibrium with the GT increased to 34.9 vol.%. causing GT inundation of the root zone (RZ) and deficit aeration in 74% of the RZ respectively. In November, with reduced rainfall amount and decreased input to groundwater, only 16% of the RZ was in deficit aeration. UPFLOW simulations of the annual soil water regime showed the months of September, October and November as high GT months suitable for planting and harvesting of only shallow rooted, short maturity crops. This knowledge will guide effective water resources and crop management in the watershed",
+      "pdf_url": "https://core.ac.uk/download/613211905.pdf",
+      "page_url": "https://core.ac.uk/works/169011329",
+      "doi": "10.36615/995gzf79",
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:08.455850"
+    },
+    {
+      "id": "cfe2da51343d",
+      "source": "CORE.ac.uk",
+      "title": "Case Studies of Roots, Tubers and Banana Seed Systems.",
+      "authors": [
+        "Almekinders, C.",
+        "Andrade-Piedra, J.",
+        "Bentley, J.",
+        "Jacobsen, K.",
+        "Thiele, G.",
+        "Walsh, S."
+      ],
+      "year": "2024",
+      "abstract": "The seed systems of RTB (root, tuber, and banana) crops are unique because they are propagated from vegetative parts of the plant, not from true seed. RTB seed is thus bulkier, more perishable, and more subject to the attacks of pests and diseases than is true seed. Because of this, there is often a gap between potential and real crop yields, which seed interventions seek to narrow. Seed systems are formal or informal networks of people and organizations that produce, plant, and distribute seed. Informal systems may deliver low quality seed, but not always. This book describes 13 RTB seed system interventions, using a framework based on the concepts of seed availability, access, and quality. The 13 case studies included (1) a potato-growers association in Ecuador, (2) a hydroponic seed potato in Peru, (3) a yam seed technology in Nigeria, (4) a banana and plantain project in Ghana, (5) a sweetpotato seed project in Tanzania and (6) one in Rwanda, (7) a seed potato system in Kenya, (8) cassava in Nicaragua, (9) seed potato in Malawi, (10) disease-resistant cassava varieties in seven African countries, (11) a tissue culture banana project, (12) an emergency plantain and banana project in East Africa, and (13) a large cassava seed project in six African countries. Good seed may be available, but farmers may not have access to it if delivery channels are poor, if the seed is too expensive, or if farmers do not know about it. Without an intervention (e.g., a project), seed is produced on-farm; shared among friends, neighbors, and family; and sold in local markets (i.e., in an informal system). Some interventions try to organize farmers into new seed delivery channels. Some of these interventions succeed better than others. Seed can be distributed with vouchers, but that has a high administrative cost. Farmer organizations (or private companies) that are already well-structured may do a better job at distributing seed; but community nurseries can also be organized, especially if the goal is to distribute a new variety to farmers as a one-off, and not to create a permanent seed-supply enterprise. Most of the interventions in this book had some information on farmer demand, but not necessarily a rigorous understanding of the seed system. In spite of this, most of the new seed met farmer demand. Most interventions worked with improved varieties, but seed interventions could favor native varieties. Genetic purity is easier to manage in RTB crops, which breed true (they are clones), but seed health must be carefully managed. Market integration is important for developing a seed system. The seed can be made affordable by subsidies, for example, but farmers are more likely to buy seed if they can sell their harvests, or if they need a new variety to meet market demand (e.g., from a food manufacturer). The interventions described in this book did a fairly good job of linking stakeholders in mutually beneficial ways",
+      "pdf_url": "https://core.ac.uk/download/659106607.pdf",
+      "page_url": "https://core.ac.uk/works/302502122",
+      "doi": null,
+      "query": "cassava root rot Nigeria",
+      "scraped_at": "2026-05-19T18:21:08.456371"
+    },
+    {
+      "id": "604ddc0c30c0",
+      "source": "CORE.ac.uk",
+      "title": "Survey of cassava mosaic and brown streak diseases and their vector whiteflies in Malawi",
+      "authors": [
+        "Maruthi, M.N.",
+        "Mtonga, Andrew P.",
+        "Musopole, Hastings T.",
+        "Pankomera, Pilirani"
+      ],
+      "year": "2024",
+      "abstract": "Cassava mosaic disease (CMD) and cassava brown streak disease (CBSD) are the two major threats to cassava production in eastern and southern Africa. There have been several interventions over the years in the fight against the two diseases. Whether these interventions have been effective or not can best be answered by continuous and periodic assessment of the diseases. This study was designed to determine the severity, incidence, and distribution of CMD and CBSD and their vector whiteflies in Malawi. Diagnostic surveys were carried out in 16 districts to assess CMD and CBSD parameters on the leaves in 2018. The magnitude of damage on cassava roots caused by CBSD was assessed in 12 districts. The study was designed also to identify alternative hosts for CMD and CBSD. The national mean CMD severity and incidence were 1.6 and 32%, respectively. The national mean CBSD severity and incidence were 1.3 and 75%, respectively. The highest number of whiteflies were recorded in Mangochi district with about 1.8 adult whiteflies per plant in farmer’s fields. There was positive correlation between disease incidence, severity and the number of adult whiteflies for both CMD and CBSD. CMD and CBSD incidence, severity and number of adult whiteflies negatively correlated with altitude. At national level, severity and incidence were higher for CMD than CBSD. CBSD foliar and root incidence and symptom severity were prominent along the shores of lake Malawi. In the contrary, CMD was not confined to the lakeshore areas. Karonga district had the highest CBSD root severity (2.1) and incidence (56%). The national mean percentage of cassava root necrosis was 5.3%. Based on these estimates, Malawi lost about US$ 42.7 million in 2018 due to CBSD root necrosis alone which could be extrapolated to the current cassava production systems. Therefore, it is imperative to improve disease management efforts while also considering the confirmed presence of alternative hosts for CMD in Malawi",
+      "pdf_url": "https://core.ac.uk/download/630040327.pdf",
+      "page_url": "https://core.ac.uk/works/163083749",
+      "doi": "10.1007/s44279-024-00133-z",
+      "query": "cassava CMD Nigeria resistance",
+      "scraped_at": "2026-05-19T18:21:16.350041"
+    },
+    {
+      "id": "e36fb0730120",
+      "source": "Semantic Scholar",
+      "title": "BIOTECHNOLOGICAL IMPROVEMENT OF CASSAVA YIELD AND PROCESSING FOR FOOD SUSTAINABILITY IN NIGERIA",
+      "authors": [
+        "A. Udebuani",
+        "C. Ukachukwu"
+      ],
+      "year": "2024",
+      "abstract": "Cassava (Manihot esculenta) was introduced into Nigeria by Portuguese merchants in 1501. Since then, it has become a major source of food and raw materials leading to an increase in demand. In Nigeria, two-thirds of the States, mainly in the southern region, produce cassava. Malnutrition among the rural populace, especially children and women has led scientists to device means of increasing the nutritional content and varieties of cassava for food sustainability in Nigeria. Many genetically modified cassava species are produced and marketed in Nigeria. Today we have varieties with vitamin A, reduced carbohydrate content, disease resistance to mention but a few.",
+      "pdf_url": "https://journal.fanres.org/index.php/IJFANRES/article/download/227/140",
+      "page_url": "https://www.semanticscholar.org/paper/b62d1283bd87201156ae330b37eb2689b5d59d76",
+      "doi": "10.46676/ij-fanres.v5i1.227",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:22.393199"
+    },
+    {
+      "id": "4de0fb5f9017",
+      "source": "CORE.ac.uk",
+      "title": "Exploring genetic variability, heritability, and trait correlations in gari and eba quality from diverse cassava varieties in Nigeria",
+      "authors": [
+        "Abioye, Racheal",
+        "Adesokan, Michael",
+        "Aghogho, Cynthia Idhigu",
+        "Asante, Isaac",
+        "Chijioke, Ugo",
+        "Dufour, Dominique",
+        "Egesi, Chiedozie",
+        "Eleblu, Saviour JY",
+        "Ikpan Smith, Andrew",
+        "Kayondo, Ismail Siraj",
+        "Kulakow, Peter",
+        "Maziya‐Dixon, Busie",
+        "Offei, Samuel K.",
+        "Ogunpaimo, Kayode",
+        "Parkes, Elizabeth",
+        "Rabbi, Ismail Y."
+      ],
+      "year": "2024",
+      "abstract": "BACKGROUND: Gari (especially in Nigeria) is an important West African food product made from cassava. It is an affordable, precooked, dry, easy to prepare and store food product. Eba is a stiff dough produced by reconstituting gari in hot water. Gari and eba quality is an important driver of varietal acceptance by farmers, processors, and consumers. RESULTS : This study characterized the genetic variability, heritability, and correlations among quality-related traits of fresh roots, gari, and eba. Thirty-three diverse genotypes, including landraces and released and advanced breeding genotypes, were used in this study. In total, 40 traits categorized into fresh root quality, colour, functional, and texture properties trait groups were assessed. We observed broad phenotypic variability among the genotypes used in this study. Dry matter content had a positive (P < 0.05) correlation with gari%, bulk density and a negative correlation with eba hardness and gumminess. Broad-sense heritability across all environments varied considerably among the different trait groups: 62% to 79% for fresh root quality, 0% to 96% for colour, 0% to 79% for functional and 0% to 57% for texture properties. CONCLUSIONS: The stable broad-sense heritability found for gari%, gari and eba colour, bulk density, swelling index, and hardness measured using instrumental texture profile analysis coupled with sufficient variability in the population indicate good potential for genetic improvement of these traits through recurrent selection. Also, it is possible to genetically improve gari%, bulk density, and swelling power by simultaneously improving the dry matter content of fresh roots",
+      "pdf_url": "https://core.ac.uk/download/646108180.pdf",
+      "page_url": "https://core.ac.uk/works/289866301",
+      "doi": "10.1002/jsfa.12889",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:24.433698"
+    },
+    {
+      "id": "4ef1f189096e",
+      "source": "CORE.ac.uk",
+      "title": "Drivers of consumer acceptability of cassava gari-eba food products across cultural and environmental settings using the triadic comparison of technologies approach (tricot)",
+      "authors": [
+        "Adesokan, Michael",
+        "Agbona, Afolabi",
+        "Alamu, Emmanuel",
+        "Bello, Abolore",
+        "Bouniol, Alexandre",
+        "De Sousa, Kauê",
+        "Dufour, Dominique",
+        "Kegah, Franklin Ngoualem",
+        "Ndjouenkeu, Robert",
+        "Olaosebikan, Deborah Olamide",
+        "Teeken, Béla",
+        "Van Etten, Jacob"
+      ],
+      "year": "2024",
+      "abstract": "BACKGROUND: Nigeria and Cameroon are multi-ethnic countries with diverse preferences for food characteristics. The present study aimed to inform cassava breeders on consumer-prioritized eba quality traits. Consumer testing was carried out using the triadic comparison of technologies (tricot). Diverse consumers in villages, towns and cities evaluated the overall acceptability of eba made from different cassava genotypes. Data from both countries were combined and linked to laboratory analyses of eba and the gari used to make it. RESULTS: There is a strong preference for eba with higher cohesiveness and eba from gari with higher brightness and especially in Cameroon, with lower redness and yellowness. Relatively higher eba hardness and springiness values are preferred in the Nigerian locations, whereas lower values are preferred in Cameroon. Trends for solubility and swelling power of the gari differ between the two countries. The study also reveals that the older improved cassava genotype TMS30572 is a benchmark genotype with superior eba characteristics across different regions in Nigeria, whereas the recently released variety Game changer performs very well in Cameroon. In both locations, the recently released genotypes Obansanjo-2 and improved variety TM14F1278P0003 have good stability and overall acceptability for eba characteristics. CONCLUSION: The wide acceptance of a single genotype across diverse geographical and cultural conditions in Nigeria, as well as three acceptable new improved varieties in both locations, indicates that consumers' preferences are surprisingly homogeneous for eba. This would enhance breeding efforts to develop varieties with wider acceptability and expand potential target areas for released varieties",
+      "pdf_url": "https://core.ac.uk/download/646107683.pdf",
+      "page_url": "https://core.ac.uk/works/289866186",
+      "doi": "10.1002/jsfa.12867",
+      "query": "cassava IITA Nigeria improvement",
+      "scraped_at": "2026-05-19T18:21:24.433943"
+    }
+  ]
+}

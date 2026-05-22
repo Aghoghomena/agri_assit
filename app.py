@@ -4,8 +4,8 @@ from dotenv import load_dotenv
 from stt import transcribe
 from language import detect_language, get_language_name
 from climate import get_climate_data, format_climate_for_prompt, get_current_season
-from nigeria_context import get_zone_context, format_zone_for_prompt
-from retriever import TextRetriever
+from knowledge_base.nigeria_context import get_zone_context, format_zone_for_prompt
+from retriever import MultiRetriever
 from rag import generate_response
 from tts import speak_text
 
@@ -15,7 +15,7 @@ load_dotenv()
 # We load this once so the model and index are not
 # reloaded on every farmer query — that would be slow
 print("⏳ Initialising AgriAssist pipeline...")
-retriever = TextRetriever()
+retriever = MultiRetriever()
 print("✅ Pipeline ready")
 
 def run_pipeline(audio_path: str, image_path: str = None, state: str = None, txt_query: str = None, is_audio: bool = False) -> dict:

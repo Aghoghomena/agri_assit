@@ -1,5 +1,5 @@
 import requests
-from nigeria_context import get_zone_context
+from knowledge_base.nigeria_context import get_zone_context
 
 
 def get_climate_data(state: str) -> dict:

@@ -1,12 +1,24 @@
 # ── LLM / LangChain ───────────────────────────────────────────
+langgraph
+langchain-core
 langchain-groq
-langchain-google-genai
-langchain-cloudflare
 langchain-openai
 langchain-deepseek
-langchain-core
+langchain-huggingface
+langchain-experimental
+langchain-text-splitters
 langsmith
 groq
+
+# ── Embeddings & Vector Search ────────────────────────────────
+sentence-transformers
+faiss-cpu
+rank-bm25
+tiktoken
+flashrank
+
+# ── Reranking ─────────────────────────────────────────────────
+# cross-encoder is included in sentence-transformers
 
 # ── Speech ────────────────────────────────────────────────────
 openai-whisper
@@ -16,10 +28,6 @@ noisereduce
 gtts
 elevenlabs
 transformers
-
-# ── Embeddings & Vector Search ────────────────────────────────
-sentence-transformers
-faiss-cpu
 
 # ── ML / Compute ──────────────────────────────────────────────
 torch
@@ -32,8 +40,12 @@ beautifulsoup4
 requests
 pandas
 
+# ── Climate ───────────────────────────────────────────────────
+# Open-Meteo — uses requests (no extra package needed)
+
 # ── Utils ─────────────────────────────────────────────────────
 python-dotenv
+pyyaml
 langdetect
 Pillow
 gradio

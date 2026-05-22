@@ -7,7 +7,6 @@ Function for each provider that takes in the model name and other parameters and
 from langchain_deepseek import ChatDeepSeek
 from langchain_openai import ChatOpenAI
 from langchain_groq import ChatGroq
-from langchain_cloudflare.chat_models import ChatCloudflareWorkersAI
 
 from dotenv import load_dotenv
 import os
@@ -59,12 +58,7 @@ def openrouter_model(model_name: str, temperature: float):
         base_url="https://openrouter.ai/api/v1",
         api_key=os.getenv("OPENROUTER_API_KEY"),
         temperature=temperature,)
-    
-def cloudflare_model(model_name: str, temperature: float):
-    """Returns an instance of the ChatCloudflareWorkersAI model with the specified parameters."""
-    return ChatCloudflareWorkersAI(
-        model_name= model_name,
-        temperature=temperature,)
+
     
 
 # Dictionary mapping model names to their corresponding factory functions. This allows us to easily retrieve the desired model by name.
@@ -72,7 +66,6 @@ models = {
     "deepseek": lambda tmp : deepseek_model("deepseek-chat", tmp),
     "granite4-micro": lambda tmp  : lmstudio_model("granite-4.0-micro", tmp),
     "granite4-micro-or": lambda tmp  : openrouter_model("ibm-granite/granite-4.0-h-micro", tmp),
-    "granite4-micro-cf": lambda tmp  : cloudflare_model("@cf/ibm-granite/granite-4.0-h-micro", tmp),
     "granite4-tiny" : lambda tmp  : lmstudio_model("ibm/granite-4-h-tiny", tmp),
     "qwen-32b": lambda tmp : groq_model("qwen/qwen3-32b", tmp),
     "qwen-32b-or": lambda tmp : openrouter_model("qwen/qwen3-32b", tmp),    

@@ -1,19 +1,21 @@
+# Copy this file to .env and fill in your keys.
+# cp env_example .env
+
 # ── LLM providers ─────────────────────────────────────────────
 GROQ_API_KEY=
-GROQ_URL=https://api.groq.com/openai/v1
-
-GEMINI_API_KEY=
-GEMINI_API_BASE=https://generativelanguage.googleapis.com/v1beta/openai/
-GEMINI_API_MODEL=gemini-2.5-flash-lite
+DEEPSEEK_API_KEY=
+OPENROUTER_API_KEY=
 
 # ── Text-to-Speech ─────────────────────────────────────────────
 # Optional — if not set, gTTS (free) is used as fallback
 ELEVENLABS_API_KEY=
 
 # ── Location ───────────────────────────────────────────────────
+# Optional — used to auto-detect farmer location
 IPINFO_TOKEN=
 
 # ── LangSmith tracing ─────────────────────────────────────────
+# Optional — set LANGCHAIN_TRACING_V2=false to disable
 LANGCHAIN_TRACING_V2=true
 LANGCHAIN_API_KEY=
 LANGCHAIN_PROJECT=agriassist

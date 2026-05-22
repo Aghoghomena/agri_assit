@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────
+# AgriAssist RAG — Central Configuration
+# Edit this file to change chunking, embedder, and reranker
+# behaviour without touching any Python source files.
+# ─────────────────────────────────────────────────────────────
+
+# ── Chunking ──────────────────────────────────────────────────
+chunking:
+  # Strategies to run when load_dataset.py is executed.
+  # Remove any you don't need to skip building those index files.
+  # Options: sentence | recursive | semantic | token
+  strategies:
+    - sentence
+    - recursive
+    - semantic
+    - token
+
+  # sentence: custom word-count splitter with one-sentence overlap
+  sentence:
+    chunk_size: 300          # target words per chunk
+
+  # recursive: LangChain splitter that tries \n\n → \n → space
+  recursive:
+    chunk_size: 1000         # characters
+    chunk_overlap: 200       # characters of overlap between chunks
+
+  # semantic: embedding-based splitter — breaks where topic shifts
+  # breakpoint_threshold_type options: percentile | standard_deviation | interquartile
+  semantic:
+    breakpoint_threshold_type: percentile
+
+  # token: splits by GPT-4 token count (cl100k_base tokeniser)
+  token:
+    chunk_size: 256          # tokens per chunk
+    chunk_overlap: 50        # token overlap between chunks
+
+
+# ── Embedders ─────────────────────────────────────────────────
+embedders:
+  # Which indexes to build when embedder.py --all is run.
+  # Comment out any you don't want to build.
+  # Options: minilm | mpnet | openai | bm25
+  build:
+    - minilm
+    - mpnet
+    - bge
+    - bm25
+
+  # Default embedder used by TextRetriever when none is specified.
+  default: minilm
+
+  # Directory where all index subdirectories are stored.
+  index_dir: indexes
+
+  # Chunking strategy whose chunks file is used when building indexes.
+  # Options: sentence | recursive | semantic | token
+  chunking: sentence
+
+
+# ── Retrieval ─────────────────────────────────────────────────
+retrieval:
+  # How many candidate chunks to fetch from the index before reranking.
+  # Should be larger than top_k_final so the reranker has material to work with.
+  top_k_candidates: 7
+
+  # Final number of chunks returned to the caller after reranking.
+  top_k_final: 3
+
+
+# ── Reranker ──────────────────────────────────────────────────
+reranker:
+  # Set to false to skip reranking entirely and return raw retrieval results.
+  enabled: true
+
+  # Which reranker(s) to use.
+  # Use a single value or both — when both are listed, scores are normalised
+  # and averaged so neither model dominates.
+  # Options: cross_encoder | flashrank
+  models:
+    - cross_encoder
+    - flashrank

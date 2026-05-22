@@ -1,24 +1,43 @@
 # Environment
 .env
+.python-version
 
 # Virtual environment
 venv/
+.venv/
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
 
-# FAISS index (generated, not source)
+# FAISS indexes (generated — rebuild with embedder.py)
 indexes/
+
+# Chunked document files (generated — rebuild with load_dataset.py)
+knowledge_base/processed/
 knowledge_base/processed_docs/
 
 # Generated audio
+audio_outputs/
 processed_audio/
 audio_tests/
 
-# Audio outputs (generated)
-audio_outputs/
-
-# Generated evaluation results
+# Evaluation results
 evaluation_results_*.json
+
+# Graph images (generated at runtime)
+agriassist*.png
 
 # IDE
 .vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
